@@ -1,0 +1,679 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-18",
+  "scope": "Bounded import of the reviewed Explorer mineral expansion: four practical material comparisons, historical reported auction context and explicit unknowns. Regional research only; no mine entrance, parcel boundary, drive time, permission or recoverable inventory is inferred.",
+  "upstreamImport": {
+    "path": "G:/AI/Documents/Codex/2026-11-18/explorer/outputs/explorer-mineral-expansion.json",
+    "sha256": "e0a94d4531da60013898a003aef641e69767c70edba28da90c20eaa8e12073da",
+    "importedAt": "2026-11-19T01:19:09.928Z",
+    "artifacts": [
+      {
+        "path": "G:/AI/Documents/Codex/2026-11-18/explorer/outputs/explorer-mineral-expansion.json",
+        "role": "mineral-opportunity-source",
+        "sha256": "e0a94d4531da60013898a003aef641e69767c70edba28da90c20eaa8e12073da",
+        "bytes": 286997
+      },
+      {
+        "path": "G:/AI/Documents/Codex/2026-11-18/explorer/outputs/explorer-expanded-index.json",
+        "role": "expanded-source-register",
+        "sha256": "925de44b8fcb49fd09c17e2c520f7a374ae93993136264d015890ee0b1283fb2",
+        "bytes": 351631
+      }
+    ]
+  },
+  "opportunities": [
+    {
+      "id": "silica-bound-copper",
+      "title": "Chrysocolla in quartz or chalcedony",
+      "minerals": [
+        "chrysocolla",
+        "quartz",
+        "chalcedony"
+      ],
+      "upstreamMaterial": "silica-bound copper material",
+      "status": "First quality and access screen",
+      "locationScope": "Helvetia is a southern-Arizona archive lead. Ray / Mineral Creek is a provenance and quality reference; neither has a verified collecting footprint or drive time.",
+      "decision": "Screen coherent, attractive copper-colored silica as a possible rough or display product. Do not value ordinary chrysocolla stain as gem silica.",
+      "evidence": "USGS Bulletin 624 (1917), p. 20, lists chrysocolla at Helvetia’s Copper Duke and Bulldozer mines and Peach prospect. It supplies no cutting-quality description. GIA’s 2019 Ray discussion identifies copper materials with quartz/chalcedony; its 2015 laboratory study found polymer in two chrysocolla-bearing cabochons.",
+      "qualityGate": "Require usable dimensions and thickness, coherent silica, attractive color, fracture and translucency observations, identity, treatment status and defensible locality provenance. “Gem silica” requires demonstrated quality; blue-green color alone is insufficient.",
+      "recoverability": "Reconcile the Helvetia mine names with maps and exact parcels. Confirm separate commercial removal rights before any recovery trial. Ray material is a reference unless lawful acquisition or operator permission is documented. Remaining material, usable block size, safe surfaces, roads and truck suitability are unknown.",
+      "costRisk": "Count field rejects, lost or cracked cutting stock, identification, any stabilization and its disclosure, cutting/polishing labor, consumables, careful packing, postage, fees and returns. Price display specimens, rough and finished stones in separate markets.",
+      "nextStep": "Locate the historical Helvetia occurrences, resolve the activity and parcel rights, then document a small authorized sample with scale and close texture photographs. Test coherence and fracture before paying for cutting or treating it as inventory.",
+      "stopCriteria": "Deprioritize cutting when observations show soft stain, earthy material, thin layers or pervasive fractures. Hold when locality, treatment, safe recovery method or commercial rights cannot be resolved.",
+      "marketEvidenceSummary": "One Arizona chrysocolla/quartz auction-house result is retained as context. Its mine, condition, treatment and buyer-premium basis are unresolved; no matched gem-silica valuation or current demand is established.",
+      "upstreamAreaIds": [
+        "explorer-helvetia-chrysocolla",
+        "explorer-ray-chrysocolla"
+      ],
+      "areaIds": [
+        "explorer-helvetia-chrysocolla",
+        "explorer-ray-chrysocolla",
+        "helvetia"
+      ],
+      "sourceIds": [
+        "usgs-b624",
+        "gia-road2019",
+        "gia-chrysocolla2015",
+        "gia-gemsilica2020",
+        "ha-chrysocolla"
+      ],
+      "marketIds": [
+        "chrysocolla-48009"
+      ],
+      "evidenceRecords": [
+        {
+          "areaId": "explorer-helvetia-chrysocolla",
+          "evidence_id": "helvetia-chrysocolla-e1",
+          "source_id": "usgs-b624",
+          "printed_pages": "20",
+          "pdf_pages": [
+            20
+          ],
+          "claim": "Chrysocolla listed at Helvetia Copper Duke and Bulldozer mines and Peach prospect.",
+          "minerals": [
+            "chrysocolla"
+          ],
+          "evidence_kind": "reported_geological_or_specimen_observation",
+          "publication_date": "1917",
+          "observation_date": null,
+          "location_date": null,
+          "recording_date": null,
+          "lineage": "usgs-b624",
+          "limitations": "Occurrence does not establish translucent gem silica, quartz-bound rough or usable block size.",
+          "url": "https://pubs.usgs.gov/bul/0624/report.pdf#page=20"
+        },
+        {
+          "areaId": "explorer-ray-chrysocolla",
+          "evidence_id": "ray-chrysocolla-e1",
+          "source_id": "gia-road2019",
+          "printed_pages": "Ray discussion",
+          "pdf_pages": [],
+          "claim": "Gemological article identifies Ray-area copper mineral materials in silica.",
+          "minerals": [
+            "chrysocolla",
+            "quartz",
+            "chalcedony"
+          ],
+          "evidence_kind": "reported_geological_or_specimen_observation",
+          "publication_date": "2019-11-18",
+          "observation_date": null,
+          "location_date": null,
+          "recording_date": null,
+          "lineage": "gia-road2019",
+          "limitations": "Reference provenance/quality comparison, not permission or remaining accessible rough.",
+          "url": "https://www.gia.edu/gia-news-research/arizona-road-trips-wild-west-gem-mineral-localities"
+        }
+      ],
+      "matchedSoldComparablesVerified": 0,
+      "expectedYield": null,
+      "expectedProfit": null,
+      "geometry": null,
+      "commercialRights": "not_checked",
+      "fieldReadiness": "not_ready"
+    },
+    {
+      "id": "fluorite-matrix",
+      "title": "Fluorite on quartz or calcite",
+      "minerals": [
+        "fluorite",
+        "quartz",
+        "calcite"
+      ],
+      "upstreamMaterial": "fluorite with quartz/calcite matrix",
+      "status": "First specimen and access screen",
+      "locationScope": "New York / Beuhman in the historical Helvetia district; Neptune / Fluxore in the Sierrita Mountains; eastern Tombstone Hills. These are distinct unresolved research areas.",
+      "decision": "Investigate intact crystal-and-matrix specimens. Industrial fluorspar grade and massive cleavage fragments do not establish a display-specimen business.",
+      "evidence": "Schrader’s USGS Bulletin 582 (1915), pp. 137–138, describes slope boulders containing green fluorite with calcite and quartz at New York / Beuhman. Muntyan’s 2016 symposium abstract describes Tombstone octahedra on quartz casts after calcite. Neptune relies on an incompletely verified Bulletin 180 table.",
+      "qualityGate": "Document intact crystal dimensions, luster, color, matrix contrast, completeness, damage, repairs and locality. Overall specimen dimensions in an auction listing are not individual crystal dimensions.",
+      "recoverability": "First locate the New York historical slope and current parcel boundaries; do not assume the described boulders survive. Resolve Neptune’s original file and Tombstone’s claimant and permitted footprint. Commercial removal, safe stable surfaces, route and truck capability remain unchecked.",
+      "costRisk": "Cleavage and fragile crystal contacts can turn a retained specimen into damaged stock during cleaning, trimming or shipping. Record breakage, preparation time, protective packing, transaction fees and unsold pieces; do not transfer an industrial ore price to specimens.",
+      "nextStep": "Start with New York / Beuhman map reconciliation and the original Neptune file; follow the cited Tombstone article for habit and provenance. If a safe surface trial is separately authorized, photograph host, crystal scale and damage before any permitted recovery.",
+      "stopCriteria": "Switch the display objective if only dull, weathered, massive or broken spar is present. Hold if the historical slope is restricted or unstable, or if recovery would require mine entry or work outside the authorized method.",
+      "marketEvidenceSummary": "One indexed Oatman sold-result record is an imperfect comparison from a different locality. Its condition and premium basis are unresolved; it provides no southern-Arizona price or recovery forecast.",
+      "upstreamAreaIds": [
+        "explorer-new-york-beuhman",
+        "explorer-tombstone-fluorite",
+        "explorer-neptune-fluorite"
+      ],
+      "areaIds": [
+        "explorer-new-york-beuhman",
+        "explorer-tombstone-fluorite",
+        "explorer-neptune-fluorite",
+        "helvetia"
+      ],
+      "sourceIds": [
+        "usgs-b582",
+        "nmt-fluorite2016",
+        "azgs-b180-partial",
+        "fluorite-handbook",
+        "ha-fluorite"
+      ],
+      "marketIds": [
+        "fluorite-49027"
+      ],
+      "evidenceRecords": [
+        {
+          "areaId": "explorer-new-york-beuhman",
+          "evidence_id": "new-york-beuhman-e1",
+          "source_id": "usgs-b582",
+          "printed_pages": "137–138",
+          "pdf_pages": [
+            148,
+            149
+          ],
+          "claim": "Schrader observed slope boulders of coarse calcite/quartz/green fluorite below a ledge between workings.",
+          "minerals": [
+            "fluorite",
+            "calcite",
+            "quartz"
+          ],
+          "evidence_kind": "reported_geological_or_specimen_observation",
+          "publication_date": "1915",
+          "observation_date": null,
+          "location_date": null,
+          "recording_date": null,
+          "lineage": "usgs-b582",
+          "limitations": "Useful historical surface observation, not guaranteed intact crystals or present availability.",
+          "url": "https://pubs.usgs.gov/bul/0582/report.pdf#page=148"
+        },
+        {
+          "areaId": "explorer-tombstone-fluorite",
+          "evidence_id": "tombstone-fluorite-e1",
+          "source_id": "nmt-fluorite2016",
+          "printed_pages": "18–19",
+          "pdf_pages": [],
+          "claim": "Abstract describes green/purple octahedra on quartz casts after calcite.",
+          "minerals": [
+            "fluorite",
+            "quartz",
+            "calcite"
+          ],
+          "evidence_kind": "reported_geological_or_specimen_observation",
+          "publication_date": "2016",
+          "observation_date": null,
+          "location_date": null,
+          "recording_date": null,
+          "lineage": "nmt-fluorite2016",
+          "limitations": "Explicit habit; present claimant/access/supply unknown.",
+          "url": "https://geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=520"
+        },
+        {
+          "areaId": "explorer-neptune-fluorite",
+          "evidence_id": "neptune-fluorite-e1",
+          "source_id": "azgs-b180-partial",
+          "printed_pages": "Table30 row33; page verification pending",
+          "pdf_pages": [],
+          "claim": "Indexed agency table reports white/purple/green fluorite and calcite/quartz/barite veins in schist, granite and aplite.",
+          "minerals": [
+            "fluorite",
+            "calcite",
+            "quartz",
+            "barite"
+          ],
+          "evidence_kind": "reported_geological_or_specimen_observation",
+          "publication_date": "1991",
+          "observation_date": null,
+          "location_date": null,
+          "recording_date": null,
+          "lineage": "azgs-b180-partial",
+          "limitations": "Partial table supports color/occurrence; free crystals, size and current yield unknown.",
+          "url": "https://azmemory.azlibrary.gov/assets/displaypdf/129375"
+        }
+      ],
+      "matchedSoldComparablesVerified": 0,
+      "expectedYield": null,
+      "expectedProfit": null,
+      "geometry": null,
+      "commercialRights": "not_checked",
+      "fieldReadiness": "not_ready"
+    },
+    {
+      "id": "wulfenite-display",
+      "title": "Wulfenite display specimens",
+      "minerals": [
+        "wulfenite"
+      ],
+      "upstreamMaterial": "wulfenite display specimens",
+      "status": "Conditional collector niche",
+      "locationScope": "Glove mine is a historical specimen and provenance reference in Santa Cruz County. Rowley auction material is a comparison from another locality, not an alternate cleared collecting site.",
+      "decision": "Retain a narrow display-specimen opportunity only if intact crystals, stable matrix and lawful supply can be demonstrated. This is not routine cutting rough.",
+      "evidence": "Rasmussen’s 2017 presentation depicts a 14 cm Glove museum specimen (MM-T554). The specimen establishes historical display material, not current recovery. Specialist discussion emphasizes fragile crystals and matrix; the two retained auction results have important condition and locality limits.",
+      "qualityGate": "Record crystal size and completeness separately from overall matrix size, matrix stability, repairs, preparation, damage and locality provenance. A few broken plates are not comparable to an intact cabinet specimen.",
+      "recoverability": "Trace the original Glove file, exact locality and present parcel/claim chain before any visit. Commercial rights, safe surface material and recovery method are unverified. A specimen photograph or historical sale does not justify entering workings or accessing a dump.",
+      "costRisk": "Allow for rejection and breakage during handling, preparation and shipping, custom protective packing, storage, selling labor, fees and returns. Exceptional older specimens can distort expectations for ordinary small fragments.",
+      "nextStep": "Review the documented specimen and its provenance, then establish whether an exact authorized stable surface source exists. If it does, document complete crystals and matrix stability before planning recovery or purchasing preparation supplies.",
+      "stopCriteria": "Hold if supply depends on mine entry, unstable features, prohibited excavation, uncertain title or poor crystal/packing survival. Exclude protected Old Yuma from a collecting shortlist.",
+      "marketEvidenceSummary": "Rowley and Glove auction-house reports show a collector context, with one opened archive and one indexed exact lot. They are not matched current-demand samples or expected find values.",
+      "upstreamAreaIds": [
+        "explorer-glove-wulfenite"
+      ],
+      "areaIds": [
+        "explorer-glove-wulfenite"
+      ],
+      "sourceIds": [
+        "rasmussen-wulfenite2017",
+        "tgms-wulfenite2018",
+        "nps-saguaro-history",
+        "ha-wulfenite",
+        "ha-glove"
+      ],
+      "marketIds": [
+        "wulfenite-48032",
+        "glove-60134"
+      ],
+      "evidenceRecords": [
+        {
+          "areaId": "explorer-glove-wulfenite",
+          "evidence_id": "glove-wulfenite-e1",
+          "source_id": "rasmussen-wulfenite2017",
+          "printed_pages": "museum specimen MM-T554",
+          "pdf_pages": [],
+          "claim": "Presentation depicts a 14cm Glove specimen, demonstrating historical display-quality material.",
+          "minerals": [
+            "wulfenite"
+          ],
+          "evidence_kind": "reported_geological_or_specimen_observation",
+          "publication_date": "2017-01-09",
+          "observation_date": null,
+          "location_date": null,
+          "recording_date": null,
+          "lineage": "rasmussen-wulfenite2017",
+          "limitations": "Photograph demonstrates one specimen; no recoverable yield or public access.",
+          "url": "https://janrasmussen.com/pdfs/Wulfenite%20AZ%202017_1_11%20pic%20pres%20pdf.pdf"
+        }
+      ],
+      "matchedSoldComparablesVerified": 0,
+      "expectedYield": null,
+      "expectedProfit": null,
+      "geometry": null,
+      "commercialRights": "not_checked",
+      "fieldReadiness": "not_ready"
+    },
+    {
+      "id": "patterned-chalcedony",
+      "title": "Patterned agate or chalcedony",
+      "minerals": [
+        "agate",
+        "chalcedony",
+        "quartz"
+      ],
+      "upstreamMaterial": "patterned agate/chalcedony",
+      "status": "Opportunistic hold",
+      "locationScope": "Broad historical references to Tucson-range lavas and Santa Rita basaltic andesite. No exact modern exposure or searchable footprint is established.",
+      "decision": "Keep this as a possible durable artisan material on an otherwise authorized outing. The present evidence does not justify a dedicated commercial collecting trip.",
+      "evidence": "USGS Bulletin 624 (1917), p. 16, lists agate in Tucson-range lavas and Santa Rita basaltic andesite. This regional occurrence record supplies no modern locality, attractive pattern, sound block dimensions or market evidence.",
+      "qualityGate": "Require attractive pattern, usable thickness and dimensions, structural integrity, porosity observations and a lawful documented source. Plain, thin or fractured fragments may not justify cutting and polishing effort.",
+      "recoverability": "Resolve the original occurrence and modern exposure before defining any field target. Surface ownership, mineral rights, commercial collection scope, safe access and truck suitability are unchecked; abundance and remaining sound rough are unknown.",
+      "costRisk": "Track saw kerf, cracks revealed by cutting, discarded material, polishing time, equipment and consumable allocation, unsold inventory, packing, postage and fees. Attractive finished agate elsewhere is not a price for unidentified local rough.",
+      "nextStep": "Find a specific original locality and specimen description. If it overlaps a separately cleared outing, record soundness, pattern, dimensions, rejected material and person-hours; seek matched sold comparables before investing in processing.",
+      "stopCriteria": "Do not plan a dedicated trip while the occurrence remains unlocated. Deprioritize if observed material is plain, porous, thin or pervasively fractured, or if lawful supply and processing effort cannot be established.",
+      "marketEvidenceSummary": "No verified local sold-price sample was found in the bounded source review. Demand, saleable quality, recoverability and economics remain unknown.",
+      "upstreamAreaIds": [
+        "explorer-tucson-agate"
+      ],
+      "areaIds": [
+        "explorer-tucson-agate"
+      ],
+      "sourceIds": [
+        "usgs-b624"
+      ],
+      "marketIds": [],
+      "evidenceRecords": [
+        {
+          "areaId": "explorer-tucson-agate",
+          "evidence_id": "tucson-agate-e1",
+          "source_id": "usgs-b624",
+          "printed_pages": "16",
+          "pdf_pages": [
+            16
+          ],
+          "claim": "Compilation lists agate in Tucson-range lavas and Santa Rita basaltic andesite.",
+          "minerals": [
+            "agate",
+            "chalcedony"
+          ],
+          "evidence_kind": "reported_geological_or_specimen_observation",
+          "publication_date": "1917",
+          "observation_date": null,
+          "location_date": null,
+          "recording_date": null,
+          "lineage": "usgs-b624",
+          "limitations": "Broad locality, no modern exposure, pattern quality, block integrity or permission.",
+          "url": "https://pubs.usgs.gov/bul/0624/report.pdf#page=16"
+        }
+      ],
+      "matchedSoldComparablesVerified": 0,
+      "expectedYield": null,
+      "expectedProfit": null,
+      "geometry": null,
+      "commercialRights": "not_checked",
+      "fieldReadiness": "not_ready"
+    }
+  ],
+  "sources": [
+    {
+      "id": "usgs-b624",
+      "title": "Useful Minerals of the United States — Schrader, Stone, Sanford",
+      "url": "https://pubs.usgs.gov/bul/0624/report.pdf",
+      "agency": "pubs.usgs.gov",
+      "publicationDate": "1917",
+      "accessed": "2026-11-18",
+      "type": "agency_compilation",
+      "notes": "Arizona printed/PDF16,20,23,32–33; page23 visually checked — Repeated district sources are not independent observations."
+    },
+    {
+      "id": "gia-road2019",
+      "title": "Arizona Road Trips — Bohannon",
+      "url": "https://www.gia.edu/gia-news-research/arizona-road-trips-wild-west-gem-mineral-localities",
+      "agency": "www.gia.edu",
+      "publicationDate": "2019-11-18",
+      "accessed": "2026-11-18",
+      "type": "gemological_reporting",
+      "notes": "Four Peaks flashes; Ray materials; Deer Creek lead — 2019 travel/access/hours are not current."
+    },
+    {
+      "id": "gia-chrysocolla2015",
+      "title": "Chrysocolla in Quartz — Beaton, Sehgal",
+      "url": "https://www.gia.edu/gems-gemology/spring-2015-gemnews-chrysocolla-quartz",
+      "agency": "www.gia.edu",
+      "publicationDate": "2015",
+      "accessed": "2026-11-18",
+      "type": "gemological_examination",
+      "notes": "Two cabochons identified as chrysocolla/quartz/chalcedony with polymer — Globe origin seller-reported; no price/yield finding."
+    },
+    {
+      "id": "gia-gemsilica2020",
+      "title": "Glass Imitating Gem Silica — Ye, Shen",
+      "url": "https://www.gia.edu/gems-gemology/summer-2020-gemnews-greenish-blue-glass-imitating-gem-silica",
+      "agency": "www.gia.edu",
+      "publicationDate": "2020",
+      "accessed": "2026-11-18",
+      "type": "gemological_examination",
+      "notes": "Three supposed gem-silica samples proved glass; quality/identity distinction — Taiwan context is not Arizona valuation."
+    },
+    {
+      "id": "ha-chrysocolla",
+      "title": "Heritage29181 lot48009",
+      "url": "https://fineart.ha.com/c/search/results.zx?archive_state=5327&auction_name=29181&auction_year=2025&dept=1544&layout=gallery&mode=archive&page=72~1&sb=1&si=2&sold_status=1526~1524",
+      "agency": "fineart.ha.com",
+      "publicationDate": null,
+      "accessed": "2026-11-18",
+      "type": "auction_house_reported_result",
+      "notes": "Opened archive: Arizona chrysocolla/quartz15.2x13.9x4.9cm;2025-11-29;sold875USD — Reported sold result, not audited settled transaction/seller net. Condition, treatment, provenance and premium basis unverified."
+    },
+    {
+      "id": "usgs-b582",
+      "title": "Mineral deposits of the Santa Rita and Patagonia Mountains, Arizona",
+      "url": "https://pubs.usgs.gov/bul/0582/report.pdf",
+      "agency": "U.S. Geological Survey",
+      "publicationDate": "1915",
+      "accessed": "2026-11-18",
+      "type": "original_historical_geological_report",
+      "notes": "Cover and relevant text on printed pp. 91, 98, 245-248; visual review of pp. 98 and 248. Expansion: printed137–138/PDF148–149 and printed271–272/PDF286–287 fluorite. — Historical geology and ore observations, not current access or specimen availability. Modern geological interpretation may differ."
+    },
+    {
+      "id": "nmt-fluorite2016",
+      "title": "Flourite localities in Arizona — Barbara Muntyan",
+      "url": "https://geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=520",
+      "agency": "geoinfo.nmt.edu",
+      "publicationDate": "2016",
+      "accessed": "2026-11-18",
+      "type": "specialist_symposium_abstract",
+      "notes": "37th NM Mineral Symposium pp18–19; DOI10.58799/NMMS-2016.520; full abstract and references — Synthesis, not exhaustive independent survey. Same lineage as Arizona symposium text."
+    },
+    {
+      "id": "azgs-b180-partial",
+      "title": "Geology and mineral resources of Arizona, Bulletin180 archive edition",
+      "url": "https://azmemory.azlibrary.gov/assets/displaypdf/129375",
+      "agency": "azmemory.azlibrary.gov",
+      "publicationDate": "1991",
+      "accessed": "2026-11-18",
+      "type": "agency_archive_partial",
+      "notes": "Indexed Table30 row33 Neptune/Fluxore; fluorspar chapter pages352–355 lead — Archive metadata1991; underlying chapter cited as Van Alstine/Moore1969. Full PDF blocked; no visual page verification."
+    },
+    {
+      "id": "fluorite-handbook",
+      "title": "Handbook of Mineralogy: Fluorite",
+      "url": "https://www.handbookofmineralogy.org/pdfs/fluorite.pdf",
+      "agency": "www.handbookofmineralogy.org",
+      "publicationDate": "2001",
+      "accessed": "2026-11-18",
+      "type": "mineral_reference",
+      "notes": "One page, version copyright2001–2005; hardness/cleavage/habit — Not identification of an unknown sample."
+    },
+    {
+      "id": "ha-fluorite",
+      "title": "Heritage29182 lot49027",
+      "url": "https://www.ha.com/c/search/results.zx?archive_state=5327&highlights=1232&layout=gallery&mode=archive&page=72~19&sb=1&si=2&sold_status=1524",
+      "agency": "www.ha.com",
+      "publicationDate": null,
+      "accessed": "2026-11-18",
+      "type": "auction_house_reported_result",
+      "notes": "Indexed exact lot: Oatman fluorite10.1x8.9x5.4cm;2025-02-08;sold149USD; direct refresh failed — Reported sold result, not audited settled transaction/seller net. Condition, treatment, provenance and premium basis unverified."
+    },
+    {
+      "id": "rasmussen-wulfenite2017",
+      "title": "Wulfenite in Arizona — Rasmussen",
+      "url": "https://janrasmussen.com/pdfs/Wulfenite%20AZ%202017_1_11%20pic%20pres%20pdf.pdf",
+      "agency": "janrasmussen.com",
+      "publicationDate": "2017-01-09",
+      "accessed": "2026-11-18",
+      "type": "specialist_specimen_presentation",
+      "notes": "Glove museum specimen MM-T554,14cm; physical properties — Photo/specimen evidence, not present supply."
+    },
+    {
+      "id": "tgms-wulfenite2018",
+      "title": "Wulfenite Is Loved — Peter Megaw",
+      "url": "https://www.tgms.org/news-archive?offset=1543022965677",
+      "agency": "www.tgms.org",
+      "publicationDate": "2018-08-30",
+      "accessed": "2026-11-18",
+      "type": "specialist_material_review",
+      "notes": "Fragility, crystal/matrix and Arizona locality discussion — Not current access, price or yield."
+    },
+    {
+      "id": "nps-saguaro-history",
+      "title": "Saguaro modern history",
+      "url": "https://www.nps.gov/sagu/learn/historyculture/modern-history.htm",
+      "agency": "www.nps.gov",
+      "publicationDate": "2025-05-06",
+      "accessed": "2026-11-18",
+      "type": "land_manager_history",
+      "notes": "Amole district and Old Yuma historical-resource context — Protected-land constraint; no boundary/title survey."
+    },
+    {
+      "id": "ha-wulfenite",
+      "title": "Heritage29176 lot48032",
+      "url": "https://fineart.ha.com/c/search/results.zx?archive_state=5327&auction_name=29176&auction_year=2024&dept=1544&layout=gallery&mode=archive&page=72~1&sb=1&si=2&sold_status=1526~1524",
+      "agency": "fineart.ha.com",
+      "publicationDate": null,
+      "accessed": "2026-11-18",
+      "type": "auction_house_reported_result",
+      "notes": "Opened archive: Rowley wulfenite/mimetite4.1x4.0x2.4cm;2024-11-16;sold575USD — Reported sold result, not audited settled transaction/seller net. Condition, treatment, provenance and premium basis unverified."
+    },
+    {
+      "id": "ha-glove",
+      "title": "Heritage8130 lot60134",
+      "url": "https://fineart.ha.com/c/search/results.zx?archive_state=5327&auction_name=8130&auction_year=2023&dept=1544&layout=gallery&mode=archive&page=72~1&sb=1&si=2&sold_status=1526~1524",
+      "agency": "fineart.ha.com",
+      "publicationDate": null,
+      "accessed": "2026-11-18",
+      "type": "auction_house_reported_result",
+      "notes": "Indexed exact lot: Glove wulfenite14.5x10x7.7cm;2023-03-07;sold3750USD — Reported sold result, not audited settled transaction/seller net. Condition, treatment, provenance and premium basis unverified."
+    },
+    {
+      "id": "ha-amethyst",
+      "title": "Heritage8068 lot72097",
+      "url": "https://fineart.ha.com/c/search.zx?saleNo=8068",
+      "agency": "fineart.ha.com",
+      "publicationDate": null,
+      "accessed": "2026-11-18",
+      "type": "auction_house_reported_result",
+      "notes": "Indexed Four Peaks faceted amethyst146.40ct;2021-12-08;sold5000USD; direct refresh failed — Reported sold result, not audited settled transaction/seller net. Condition, treatment, provenance and premium basis unverified."
+    },
+    {
+      "id": "ha-unsold-ray",
+      "title": "Heritage upcoming Ray slab78026",
+      "url": "https://fineart.ha.com/c/search/results.zx?dept=1544&layout=list&live_state=5318~5319~5321~5324&mode=live&page=50~35&sb=1&si=1",
+      "agency": "fineart.ha.com",
+      "publicationDate": null,
+      "accessed": "2026-11-18",
+      "type": "auction_estimate_not_sale",
+      "notes": "Auction212647 scheduled2026-11-19;Ray slab23.11x17.14x1.02cm;estimate300USD up — Upcoming on research date; bids/estimates are not sale evidence."
+    }
+  ],
+  "marketEvidence": [
+    {
+      "market_id": "chrysocolla-48009",
+      "source_id": "ha-chrysocolla",
+      "material": "chrysocolla/quartz",
+      "locality": "Arizona, mine unspecified",
+      "sale_date": "2025-11-29",
+      "auction": "29181",
+      "lot": "48009",
+      "dimensions_cm": [
+        15.2,
+        13.9,
+        4.9
+      ],
+      "reported_sold_usd": 875,
+      "verification": "opened_archive",
+      "comparison_limit": "Not proven gem silica; no precise locality match.",
+      "evidence_kind": "auction_house_reported_sold",
+      "currency": "USD",
+      "settlement_audited": false,
+      "premium_basis": "not_verified",
+      "seller_net_usd": null,
+      "condition_report": "not_inspected",
+      "treatment": "not_verified",
+      "provenance": "auction_house_reported",
+      "current_market_value_usd": null
+    },
+    {
+      "market_id": "wulfenite-48032",
+      "source_id": "ha-wulfenite",
+      "material": "wulfenite/mimetite",
+      "locality": "Rowley, Arizona",
+      "sale_date": "2024-11-16",
+      "auction": "29176",
+      "lot": "48032",
+      "dimensions_cm": [
+        4.1,
+        4,
+        2.4
+      ],
+      "reported_sold_usd": 575,
+      "verification": "opened_archive",
+      "comparison_limit": "Different locality from Glove; condition differences unknown.",
+      "evidence_kind": "auction_house_reported_sold",
+      "currency": "USD",
+      "settlement_audited": false,
+      "premium_basis": "not_verified",
+      "seller_net_usd": null,
+      "condition_report": "not_inspected",
+      "treatment": "not_verified",
+      "provenance": "auction_house_reported",
+      "current_market_value_usd": null
+    },
+    {
+      "market_id": "fluorite-49027",
+      "source_id": "ha-fluorite",
+      "material": "fluorite",
+      "locality": "Oatman, Arizona",
+      "sale_date": "2025-02-08",
+      "auction": "29182",
+      "lot": "49027",
+      "dimensions_cm": [
+        10.1,
+        8.9,
+        5.4
+      ],
+      "reported_sold_usd": 149,
+      "verification": "indexed_exact_lot_archive",
+      "comparison_limit": "Different habit/locality/condition may defeat comparison with southern leads.",
+      "evidence_kind": "auction_house_reported_sold",
+      "currency": "USD",
+      "settlement_audited": false,
+      "premium_basis": "not_verified",
+      "seller_net_usd": null,
+      "condition_report": "not_inspected",
+      "treatment": "not_verified",
+      "provenance": "auction_house_reported",
+      "current_market_value_usd": null
+    },
+    {
+      "market_id": "glove-60134",
+      "source_id": "ha-glove",
+      "material": "wulfenite",
+      "locality": "Glove, Arizona",
+      "sale_date": "2023-03-07",
+      "auction": "8130",
+      "lot": "60134",
+      "dimensions_cm": [
+        14.5,
+        10,
+        7.7
+      ],
+      "reported_sold_usd": 3750,
+      "verification": "indexed_exact_lot_archive",
+      "comparison_limit": "Large older exceptional specimen; no ordinary find-value inference.",
+      "evidence_kind": "auction_house_reported_sold",
+      "currency": "USD",
+      "settlement_audited": false,
+      "premium_basis": "not_verified",
+      "seller_net_usd": null,
+      "condition_report": "not_inspected",
+      "treatment": "not_verified",
+      "provenance": "auction_house_reported",
+      "current_market_value_usd": null
+    },
+    {
+      "market_id": "amethyst-72097",
+      "source_id": "ha-amethyst",
+      "material": "faceted amethyst",
+      "locality": "Four Peaks, Arizona",
+      "sale_date": "2021-12-08",
+      "auction": "8068",
+      "lot": "72097",
+      "weight_ct": 146.4,
+      "reported_sold_usd": 5000,
+      "verification": "indexed_exact_lot_archive",
+      "comparison_limit": "Exceptional finished gem, old transaction; excludes ordinary rough/collecting forecasts.",
+      "evidence_kind": "auction_house_reported_sold",
+      "currency": "USD",
+      "settlement_audited": false,
+      "premium_basis": "not_verified",
+      "seller_net_usd": null,
+      "condition_report": "not_inspected",
+      "treatment": "not_verified",
+      "provenance": "auction_house_reported",
+      "current_market_value_usd": null
+    }
+  ],
+  "nonSaleEvidence": [
+    {
+      "market_id": "ray-upcoming-78026",
+      "source_id": "ha-unsold-ray",
+      "material": "Ray chrysocolla slab",
+      "auction": "212647",
+      "lot": "78026",
+      "scheduled_date": "2026-11-19",
+      "dimensions_cm": [
+        23.11,
+        17.14,
+        1.02
+      ],
+      "estimate_low_usd": 300,
+      "evidence_kind": "upcoming_estimate_not_sale",
+      "reported_sold_usd": null
+    }
+  ],
+  "limitations": [
+    "Commercial potential is a testable hypothesis. No yield, current value, sales rate, profit or commercially authorized collecting target has been established.",
+    "Published auction reports are kept separate from user-documented sales, asking prices and upcoming estimates. Two archives were opened; three exact-lot results are indexed evidence. Settlement, premium basis, treatment, condition and seller net were not verified.",
+    "No representative recent sold-and-unsold sample supports demand forecasts. Ordinary specimens, rough, finished cabochons and an exceptional faceted amethyst are different products.",
+    "Helvetia chrysocolla occurrence does not establish gem silica. A museum specimen, source photograph, claim name or ore grade does not establish remaining surface material.",
+    "All exact footprints, present rights, commercial removal scope, routes and truck suitability remain unresolved. Historical or personal-collection permissions do not establish commercial rights.",
+    "The original research PDFs and full condition reports are linked, not bundled; the app keeps the dated summaries and source register available offline."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-18",
+  "futureReferences": [
+    {
+      "id": "four-peaks",
+      "name": "Four Peaks amethyst",
+      "minerals": [
+        "amethyst"
+      ],
+      "region": "Mazatzal Mountains, northeast of Phoenix",
+      "status": "Longer-trip / controlled-access reference",
+      "evidence": "The operator describes amethyst colors from light lilac to very dark purple, including a deep violet material with red flashes. GIA's 2019 account also describes red and blue flashes.",
+      "access": "The operator describes privately owned mine land and no road to the mine; access is by helicopter or a long hike. No visit, collecting permission or current tour has been verified.",
+      "driveMinutes": null,
+      "driveNote": "Outside the initial Tucson local-weekend research scope. The user's remembered four-to-six-hour trip is unverified; no routed travel time is supplied.",
+      "memoryMatch": "A plausible match to the remembered vivid Arizona amethyst, not a confirmed identification.",
+      "sourceIds": [
+        "four-peaks-operator",
+        "gia-arizona-2019"
+      ],
+      "tripReady": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "four-peaks-operator",
+      "title": "About Four Peaks Mining Co.",
+      "agency": "Four Peaks Mining Co. — operator",
+      "url": "https://fourpeaksmining.com/pages/about",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Current operator description",
+      "notes": "Primary operator source for private land, no-road access and described amethyst appearance. No current visit or collecting permission checked.",
+      "offlineRights": "Short original summary only; operator images and text not copied.",
+      "verificationMethod": "Operator page opened and relevant access/color passages inspected."
+    },
+    {
+      "id": "gia-arizona-2019",
+      "title": "Arizona Road Trips: Wild West Gem and Mineral Localities",
+      "agency": "Gemological Institute of America",
+      "url": "https://www.gia.edu/gia-news-research/arizona-road-trips-wild-west-gem-mineral-localities",
+      "published": "2019-11-18",
+      "accessed": "2026-11-18",
+      "kind": "Historical gemological feature",
+      "notes": "GIA's amethyst description helps interpret the user's memory. Historical tours/access descriptions are not current booking information.",
+      "offlineRights": "Short original summary only; no GIA images copied.",
+      "verificationMethod": "GIA page opened; Four Peaks subsection inspected."
+    }
+  ]
+}

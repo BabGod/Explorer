@@ -1,0 +1,42 @@
+/* Loaded after the desktop and module styles. Desktop proportions stay unchanged. */
+:root{--mobile-banner-height:0px;--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:20px}body{min-width:280px}.workspace,.main,.panel-body,.form-field{min-width:0}
+[hidden]{display:none!important}.mobile-nav-close,.mobile-nav-shade{display:none}
+.explorer-connection{position:relative;z-index:22;background:#fff4dd;border-bottom:1px solid #dec397;padding:12px max(18px,env(safe-area-inset-right)) 12px max(18px,env(safe-area-inset-left));color:#684c22;font-size:14px;line-height:1.5;display:flex;gap:14px;align-items:center;justify-content:center}
+.explorer-connection p{margin:0;color:inherit;max-width:880px}.explorer-connection button{flex:none;min-height:44px;padding:8px 14px;border:1px solid #b99c69;background:white;border-radius:6px;color:inherit}
+.mobile-app-tools{margin-top:16px}.mobile-app-tools button{width:100%;white-space:normal;font-size:13px;min-height:44px}.mobile-app-tools p{font-size:12px;margin:8px 0;color:var(--muted)}
+.explorer-install{width:min(520px,calc(100vw - 28px));padding:24px}.explorer-install h2{font-size:24px}.explorer-install p{line-height:1.6}.explorer-install .actions{margin-top:20px}.explorer-install button{min-height:44px}
+@media(pointer:coarse){button,.btn,.nav button,summary,.record-title{min-height:44px}input[type=checkbox]{width:22px;height:22px;flex:none}.inline-check{min-height:44px;gap:12px}.close-btn{min-width:44px}}
+@media(max-width:700px){
+ body{padding-bottom:var(--safe-bottom)}body[data-mobile-nav=open]{overflow:hidden}
+ .sidebar{width:min(320px,88vw);padding:calc(16px + var(--safe-top)) 16px calc(24px + var(--safe-bottom));max-height:100dvh;overscroll-behavior:contain;visibility:hidden;box-shadow:12px 0 40px #203a482b}
+ .sidebar.open{visibility:visible}.sidebar .brand{padding:12px 8px 22px}.nav button{min-height:46px;padding:12px 14px;font-size:15px}.nav-label{padding-top:20px}
+ .mobile-nav-close{display:inline-flex;align-self:flex-end;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 12px;background:transparent;color:var(--text);border:1px solid var(--line);border-radius:7px;font-size:14px}
+ .mobile-nav-shade.is-open{display:block;position:fixed;inset:0;z-index:19;border:0;background:#18323d66;width:100%;height:100%;padding:0;cursor:pointer}
+ .topbar{min-height:calc(64px + var(--safe-top));height:auto;padding:calc(10px + var(--safe-top)) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));gap:12px}.mobile-menu{min-height:44px;min-width:44px;padding:10px}
+ .main{padding:24px max(16px,env(safe-area-inset-right)) calc(28px + var(--safe-bottom)) max(16px,env(safe-area-inset-left));overflow-wrap:anywhere}
+ h1,.pagehead h1{font-size:clamp(28px,7.4vw,35px);line-height:1.18}.hero h1{font-size:clamp(30px,8vw,37px)}
+ input,select,textarea,.global-target select,.filters select{font-size:16px!important;min-width:0;max-width:100%}input:not([type=checkbox]):not([type=radio]),select{min-height:46px}textarea{min-height:116px;line-height:1.5}
+ button,.btn,summary{min-height:44px}.btn{white-space:normal;text-align:center}.actions{gap:10px}.pagehead>.actions{width:100%}.pagehead>.actions>.btn{flex:1 1 140px}
+ .global-target{grid-template-columns:minmax(0,1fr);gap:15px;padding:16px}.global-target .filter-count{font-size:13px;line-height:1.5}
+ .filters .search,.filters select{min-width:0;flex:1 1 100%}.filters .filter-count{white-space:normal}
+ .panel-head{flex-wrap:wrap;align-items:flex-start;gap:12px}.panel-head h2{line-height:1.35}.panel-head .actions{justify-content:flex-start}.panel-body{padding:19px 17px}
+ .grid2,.grid3,.dossier-layout,.specimen-grid,.form-grid{grid-template-columns:minmax(0,1fr)}.form-grid{gap:17px}.form-field{line-height:1.5}.form-field.full{grid-column:auto}
+ .table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}table{font-size:14px}th,td{padding:13px 12px}.table-wrap .btn{min-width:70px}.record-title{text-wrap:pretty}
+ .row{align-items:flex-start;flex-wrap:wrap}.row>.actions{margin-left:0}.row-left{min-width:0}.row-left>div{min-width:0}.row h3{overflow-wrap:anywhere}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{min-width:0;padding:15px 13px}.metric strong{font-size:25px;overflow-wrap:anywhere}.metric-top{font-size:12px;gap:8px}.metric small{line-height:1.45;display:block}
+ .calendar{width:100%}.calendar-day{min-width:0;min-height:84px;padding:6px 3px;overflow:hidden}.calendar-day .event{font-size:10px;white-space:normal;overflow-wrap:anywhere}.calendar-top{gap:8px;padding:14px 10px}.calendar-top h2{font-size:18px;text-align:center}.calendar-top .btn{padding:9px}
+ dialog,#cyberdeck-root dialog,#fieldkit-root dialog,.claims-dialog{max-width:calc(100vw - 20px)!important;width:calc(100vw - 20px)!important;max-height:calc(100dvh - 24px - var(--safe-top) - var(--safe-bottom))!important;margin:auto;padding:0;overscroll-behavior:contain;border-radius:10px}
+ dialog .dialog-head,dialog .panel-head{padding:18px 16px;gap:12px}dialog .dialog-head h2,dialog .panel-head h2{font-size:21px;flex:1;min-width:0}dialog .dialog-body,dialog .panel-body{padding:18px 16px calc(22px + var(--safe-bottom))}.dialog-foot{align-items:stretch;gap:14px}.dialog-foot>.actions,.dialog-foot>div{display:flex;flex-wrap:wrap;gap:10px}.close-btn{min-width:44px;min-height:44px;flex:none}
+ dialog.explorer-install{padding:22px!important}.claims-preview{max-width:100%;min-width:0}.report-pre{max-width:100%;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.answer-text{font-size:16px}.source-link{word-break:break-word}
+ #cyberdeck-root .cd-grid{grid-template-columns:minmax(0,1fr)!important}.claims-detail-grid,.claims-receipts,.claims-routes{grid-template-columns:minmax(0,1fr)!important}
+ .toast{bottom:calc(18px + var(--safe-bottom));font-size:14px;padding:12px 18px;max-width:calc(100vw - 28px);width:max-content}
+ .explorer-connection{align-items:flex-start;flex-wrap:wrap;justify-content:flex-start;padding-top:calc(12px + var(--safe-top));font-size:14px}.explorer-connection button{min-width:100px}
+}
+@media(max-width:360px){.metrics{grid-template-columns:minmax(0,1fr)}.top-meta .avatar{display:none}.main{padding-left:12px;padding-right:12px}.panel-body{padding:16px 14px}}
+:where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #23786b;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* A visible connection notice takes space above the fixed navigation. */
+.sidebar{top:var(--mobile-banner-height)}
+@media(max-width:700px){.sidebar{max-height:calc(100dvh - var(--mobile-banner-height))}}

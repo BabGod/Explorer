@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-18",
+  "importedFrom": "../outputs/arizona-claim-workflow.json",
+  "upstreamStatus": "research_module_reviewed_not_deployed",
+  "review": {
+    "type": "distinct_solo_post_draft_accuracy_and_practicality_pass",
+    "completed_on": "2026-11-18",
+    "record": "Arizona-Claim-Review-and-Validation.md",
+    "independent_human_or_legal_review": false
+  },
+  "sources": [
+    {
+      "id": "cfr3830",
+      "title": "43 CFR part 3830",
+      "url": "https://www.ecfr.gov/current/title-43/part-3830",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "cfr3832",
+      "title": "43 CFR part 3832",
+      "url": "https://www.ecfr.gov/current/title-43/part-3832",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "cfr3833",
+      "title": "43 CFR part 3833",
+      "url": "https://www.ecfr.gov/current/title-43/part-3833",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "cfr3834",
+      "title": "43 CFR part 3834",
+      "url": "https://www.ecfr.gov/current/title-43/part-3834",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "cfr3835",
+      "title": "43 CFR part 3835",
+      "url": "https://www.ecfr.gov/current/title-43/part-3835",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "cfr3836",
+      "title": "43 CFR part 3836",
+      "url": "https://www.ecfr.gov/current/title-43/part-3836",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "cfr3838",
+      "title": "43 CFR part 3838",
+      "url": "https://www.ecfr.gov/current/title-43/part-3838",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "cfr3000",
+      "title": "43 CFR part 3000",
+      "url": "https://www.ecfr.gov/current/title-43/part-3000",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "cfr1820",
+      "title": "43 CFR part 1820",
+      "url": "https://www.ecfr.gov/current/title-43/part-1820",
+      "checkedOn": "2026-11-18",
+      "notes": "Downloaded official eCFR XML dated 2026-11-13; refresh before a filing.",
+      "sections": "See rule-specific sections"
+    },
+    {
+      "id": "az27-201",
+      "title": "A.R.S. 27-201",
+      "url": "https://www.azleg.gov/ars/27/00201.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Full section"
+    },
+    {
+      "id": "az27-202",
+      "title": "A.R.S. 27-202",
+      "url": "https://www.azleg.gov/ars/27/00202.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Full section"
+    },
+    {
+      "id": "az27-203",
+      "title": "A.R.S. 27-203",
+      "url": "https://www.azleg.gov/ars/27/00203.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Full section"
+    },
+    {
+      "id": "az27-204",
+      "title": "A.R.S. 27-204",
+      "url": "https://www.azleg.gov/ars/27/00204.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Full section"
+    },
+    {
+      "id": "az27-205",
+      "title": "A.R.S. 27-205",
+      "url": "https://www.azleg.gov/ars/27/00205.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Full section"
+    },
+    {
+      "id": "az27-208",
+      "title": "A.R.S. 27-208",
+      "url": "https://www.azleg.gov/ars/27/00208.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Full section"
+    },
+    {
+      "id": "az11-475",
+      "title": "A.R.S. 11-475",
+      "url": "https://www.azleg.gov/ars/11/00475.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "A.1; general recording fee"
+    },
+    {
+      "id": "az11-480",
+      "title": "A.R.S. 11-480",
+      "url": "https://www.azleg.gov/ars/11/00480.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Document format"
+    },
+    {
+      "id": "az1-243",
+      "title": "A.R.S. 1-243",
+      "url": "https://www.azleg.gov/ars/1/00243.htm",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "A; computation of time"
+    },
+    {
+      "id": "blm-locating",
+      "title": "BLM locating a mining claim",
+      "url": "https://www.blm.gov/programs/energy-and-minerals/mining-and-minerals/locatable-minerals/mining-claims/locating-a-claim",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Land status, withdrawals, acquired lands and split estates"
+    },
+    {
+      "id": "blm-discovery",
+      "title": "BLM discovery",
+      "url": "https://www.blm.gov/programs/energy-and-minerals/mining-and-minerals/locatable-minerals/discovery",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Prudent-person and marketability standards"
+    },
+    {
+      "id": "blm-fees",
+      "title": "BLM mining claim fees",
+      "url": "https://www.blm.gov/programs/energy-and-minerals/mining-and-minerals/locatable-minerals/mining-claims/fees",
+      "checkedOn": "2026-11-18",
+      "notes": "Current page quotes new fee schedule from 2024-09-01. Reconfirm before submission.",
+      "sections": "New and annual fees; MLRS; waivers; amendments/transfers"
+    },
+    {
+      "id": "blm-fixed",
+      "title": "BLM fixed filing fees",
+      "url": "https://www.blm.gov/fixed-filing-fee-schedule-blm-energy-and-minerals",
+      "checkedOn": "2026-11-18",
+      "notes": "Current webpage links FY2026 schedule; no later FY2027 notice verified. Current displayed values are the research baseline, not a locked future quote. 43 CFR 3000.120 provides annual October 1 adjustments.",
+      "sections": "Mining Law Administration table"
+    },
+    {
+      "id": "blm-mlrs",
+      "title": "BLM MLRS",
+      "url": "https://www.blm.gov/services/land-records/mlrs",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Account, help, payments and reports"
+    },
+    {
+      "id": "blm-az",
+      "title": "BLM Arizona Public Room",
+      "url": "https://www.blm.gov/media/public-room/arizona",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Arizona State Office contact"
+    },
+    {
+      "id": "blm-ops",
+      "title": "BLM Arizona operator information",
+      "url": "https://www.blm.gov/sites/default/files/documents/files/3809_3715%20Operator%20Information.pdf",
+      "checkedOn": "2026-11-18",
+      "notes": "Agency guidance; consult current rules and responsible field office for actual operation.",
+      "sections": "3809 surface management and 3715 occupancy"
+    },
+    {
+      "id": "asld-app",
+      "title": "ASLD applications and permits",
+      "url": "https://land.az.gov/applications-permits",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Mineral and Oil & Gas table"
+    },
+    {
+      "id": "asld-faq",
+      "title": "ASLD MEP FAQ",
+      "url": "https://land.az.gov/sites/default/files/2024-11/FAQs%20Applying%20for%20a%20Mineral%20Exploration%20%20Permit%20-%2010-2024.pdf",
+      "checkedOn": "2026-11-18",
+      "notes": "October 2024 version; MEP does not itself authorize geologic investigation without approved GFOP.",
+      "sections": "Questions 1-2"
+    },
+    {
+      "id": "pima-route",
+      "title": "Pima how to record",
+      "url": "https://recorder.pima.gov/eRecording",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Online public portal; mail and in-person"
+    },
+    {
+      "id": "pima-faq",
+      "title": "Pima recording FAQ",
+      "url": "https://recorder.pima.gov/RecordingFAQ",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Address, contact and document procedures"
+    },
+    {
+      "id": "pima-fee",
+      "title": "Pima fees",
+      "url": "https://www.recorder.pima.gov/Fees",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Recording any document $30"
+    },
+    {
+      "id": "sc-route",
+      "title": "Santa Cruz Recorder",
+      "url": "https://santacruzcountyaz.gov/287/Recorder",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Contact and recording services"
+    },
+    {
+      "id": "sc-fee",
+      "title": "Santa Cruz 2026 fees",
+      "url": "https://www.santacruzcountyaz.gov/DocumentCenter/View/23217",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Page 1"
+    },
+    {
+      "id": "cochise-route",
+      "title": "Cochise Recorder",
+      "url": "https://www.cochise.az.gov/498/Recorder",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Contact and electronic recording partners"
+    },
+    {
+      "id": "cochise-fee",
+      "title": "Cochise recording fees",
+      "url": "https://www.cochise.az.gov/506/Recording-Fees",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Recording document $30"
+    },
+    {
+      "id": "pinal-route",
+      "title": "Pinal Recorder FAQ",
+      "url": "https://www.pinal.gov/m/faq?cat=75",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Mail with original and check/MO; contact office for e-record partners"
+    },
+    {
+      "id": "pinal-contact",
+      "title": "Pinal office locations",
+      "url": "https://explore.pinal.gov/820/Office-Locations",
+      "checkedOn": "2026-11-18",
+      "notes": "",
+      "sections": "Florence office"
+    },
+    {
+      "id": "pinal-mail",
+      "title": "Pinal County Resource Manual 2025",
+      "url": "https://treasurer.pinal.gov/downloads/PINAL%20COUNTY%20RESOURCE%20MANUAL%202025.pdf",
+      "checkedOn": "2026-11-18",
+      "notes": "Recorder PO Box 848; adjacent PO Box 827 belongs to Board/Clerk, not Recorder. Reconfirm mailing before use.",
+      "sections": "Section 8 County Contacts, County Recorder column"
+    }
+  ],
+  "rules": {
+    "countyRecording": {
+      "days": 90,
+      "sourceIds": [
+        "az27-203"
+      ]
+    },
+    "federalRecording": {
+      "days": 90,
+      "sourceIds": [
+        "cfr3833"
+      ]
+    },
+    "monuments": {
+      "days": 90,
+      "sourceIds": [
+        "az27-203",
+        "az27-204",
+        "az27-205"
+      ]
+    },
+    "annualMaintenance": {
+      "month": 9,
+      "day": 1,
+      "sourceIds": [
+        "cfr3834",
+        "cfr3835"
+      ]
+    },
+    "annualDocuments": {
+      "month": 12,
+      "day": 30,
+      "sourceIds": [
+        "cfr3835",
+        "cfr3836"
+      ]
+    },
+    "dimensions": {
+      "lodeLength": 1500,
+      "lodeWidth": 600,
+      "placerPerLocator": 20,
+      "placerMax": 160,
+      "sourceIds": [
+        "cfr3832"
+      ]
+    }
+  },
+  "fees": {
+    "processing": 25,
+    "location": 49,
+    "maintenance": 200,
+    "placerUnitAcres": 20,
+    "countyStandard": 30,
+    "annualDocument": 15,
+    "sourceIds": [
+      "blm-fees",
+      "blm-fixed",
+      "az11-475"
+    ],
+    "requiresReconfirmation": true
+  },
+  "feeNotes": [
+    "Current BLM displayed fee schedule checked, but a later FY2027 fixed-fee notice was not verified; confirm on transaction date.",
+    "County baseline is USD 30 per instrument; document classification and all extra charges require confirmation.",
+    "Initial maintenance cannot be waived. Crossing September 1 before first BLM recording can add a second assessment-year maintenance component."
+  ],
+  "referenceRules": [
+    {
+      "id": "land",
+      "title": "Resolve the mineral estate before staking",
+      "text": "Determine exact parcel, public-domain versus acquired minerals, surface manager, mineral owner, withdrawals/segregations and existing rights using MLRS case documents, master title plats/historical indexes and county records. Empty GIS polygons or a closed claim do not establish open land. National Forest surface does not remove BLM recording requirements.",
+      "sourceIds": [
+        "blm-locating",
+        "cfr3830"
+      ],
+      "section": "3830.5; locating page"
+    },
+    {
+      "id": "eligibility",
+      "title": "Qualified claimant",
+      "text": "Record every locator legal name, mailing address and basis of eligibility: US citizen at state age of discretion; legal immigrant who has filed application for citizenship; eligible state-organized business entity; or duly authorized agent for a qualified locator. Do not equate permanent residence alone with eligibility.",
+      "sourceIds": [
+        "cfr3830"
+      ],
+      "section": "3830.3"
+    },
+    {
+      "id": "discovery",
+      "title": "Discovery and material classification",
+      "text": "A historical occurrence, photograph, attractive rock, posted notice or recording receipt does not establish a valuable mineral discovery. Document exposure within each claim and evidence addressing prudent-person and marketability standards. Identify locatable versus leasable minerals and common-variety saleable materials before selecting a claim. Do not use a claim to acquire a recreational campsite or bypass commercial collection permission.",
+      "sourceIds": [
+        "blm-discovery",
+        "cfr3830",
+        "cfr3832"
+      ],
+      "section": "3830.12; 3832.11 and .21"
+    },
+    {
+      "id": "dimensions",
+      "title": "Choose claim type from deposit geology",
+      "text": "Lode: in-place vein/lode, maximum 1500 feet along and 300 feet each side of middle (600 total). Placer: maximum 20 acres per individual; association maximum 160 acres with 20 acres per bona fide locator/entity, eight for 160. No dummy locators. Each 10-acre placer subdivision must be mineral-in-character. Use legal subdivision rules where applicable; do not label a vein claim placer merely to obtain more land. Mill/tunnel sites are separate specialist branches.",
+      "sourceIds": [
+        "cfr3832"
+      ],
+      "section": "3832.21-.22; .30-.45"
+    },
+    {
+      "id": "notice",
+      "title": "Physical Arizona location notice",
+      "text": "Lode: signed notice on a centerline monument within boundaries; stone at least 3 feet high or upright post at least 4 feet above ground. Include name of claim, locator name/address, date, length/width, distances from monument to each end, general course and natural/permanent monument tie; include legal section/township/range if known. Placer/mill notice goes on a separate monument at a corner within boundaries. Record actual field date; do not backdate a draft.",
+      "sourceIds": [
+        "az27-201",
+        "az27-202",
+        "az27-205"
+      ],
+      "section": "27-201; 27-202 A; 27-205"
+    },
+    {
+      "id": "boundaries",
+      "title": "Monument boundaries and record within 90 days",
+      "text": "Arizona requires county recording of the executed notice with attached map and boundary monumenting within 90 days after location. Lode: six corner/end-center posts or stone monuments; posts at least 4 feet above ground and 1.5-inch cross-section, stones at least 3 feet high, identified for corner/end center. Placer/mill: corners and angle points only. Failure of the statutory timely requirements constitutes abandonment.",
+      "sourceIds": [
+        "az27-203",
+        "az27-204",
+        "az27-205"
+      ],
+      "section": "27-203 A,D; 27-204; 27-205"
+    },
+    {
+      "id": "map",
+      "title": "Map and legal description",
+      "text": "Map no larger than 8.5 x 14 inches, scale 1 inch equals no more than 2000 feet. Show claim/type, county, north arrow, scale, S/T/R, monument types, bearings/distances between corners and a course/distance tie to the prescribed survey or other qualifying monument. Use legal subdivisions for conforming placer/mill descriptions where 27-203 permits their substitution for C.3/C.8. Add projected/protracted S/T/R for unsurveyed areas to best ability. Federal description also includes state, meridian and quarter-section aliquot parts; unsurveyed land requires suitable metes/bounds and ground-identifiable tie. Preserve source survey, CRS/datum and uncertainty. GPS coordinates supplement rather than replace the legal description. A professional survey is not universally required by 27-203, but the map must meet its ground-identification standard.",
+      "sourceIds": [
+        "az27-203",
+        "cfr3832"
+      ],
+      "section": "27-203 B,C; 3832.12"
+    },
+    {
+      "id": "format",
+      "title": "County document format",
+      "text": "Use a descriptive caption, legible original and lawful original signatures; maximum 8.5 x 14 inches, minimum 10-point text, half-inch margins, first-page 2-inch top recording space (left 3.5 inches may hold return information). A correction must identify prior recording. Check execution/notary requirements for each document and the county electronic method; do not assume every notice needs notarization or every electronic signature is acceptable.",
+      "sourceIds": [
+        "az11-480"
+      ],
+      "section": "11-480"
+    },
+    {
+      "id": "two-filings",
+      "title": "Separate county and BLM submissions",
+      "text": "File the county notice/map in the county of situs and a copy of the notice with BLM Arizona State Office by the 90th day after location. BLM may receive the notice recorded or to be recorded locally; keep both deadlines independently active. Capture all locators, date, name/type, legal land description and fees. If land crosses a county boundary, resolve recording in each affected county before packet approval.",
+      "sourceIds": [
+        "az27-203",
+        "cfr3833"
+      ],
+      "section": "3833.11"
+    },
+    {
+      "id": "fee",
+      "title": "New and recurring fee baseline",
+      "text": "Displayed federal fees: $25 processing + $49 location + initial maintenance $200 per lode/mill/tunnel or $200 for each 20 acres or fraction of placer. Thus lode/20-acre placer $274, 40-acre association placer $474. Initial maintenance cannot be waived or prorated. Standard county recording is $30 per instrument; added vendor/copy/postage/notary/map-classification charges must be confirmed. The attached claim map is not automatically a separately chargeable large-format survey plat.",
+      "sourceIds": [
+        "blm-fees",
+        "blm-fixed",
+        "cfr3834",
+        "az11-475"
+      ],
+      "section": "3834.11,.14; 3000.120 current schedule"
+    },
+    {
+      "id": "rollover",
+      "title": "September rollover",
+      "text": "Annual maintenance or eligible waiver is due on/before September 1 for the assessment year beginning that day. A claim located before September 1 and first recorded with BLM on/after it owes initial plus next-year maintenance unless a valid next-year waiver accompanies timely recording. This is not a waiver of initial maintenance. A location made September 1 belongs to the new assessment year under the current definition.",
+      "sourceIds": [
+        "blm-fees",
+        "cfr3830",
+        "cfr3834",
+        "cfr3835"
+      ],
+      "section": "3830.5; 3834.11; 3835.14"
+    },
+    {
+      "id": "waiver",
+      "title": "Small miner waiver is conditional",
+      "text": "All claimants plus related parties must satisfy nationwide ten-or-fewer claims/sites and the other conditions. Related parties include spouse/dependent children and controlled/common-control persons/entities. Use Form 3830-2 with original signatures of all owners or documented agent; no fee. File by September 1, except the timely newly recorded rollover branch in 3835.14. Current BLM page excludes maintenance waivers from MLRS online filing; use appropriate paper route. Eligibility needs review, never a default checked box.",
+      "sourceIds": [
+        "cfr3830",
+        "cfr3835",
+        "blm-fees"
+      ],
+      "section": "3830.5; 3835.1,.10-.15"
+    },
+    {
+      "id": "annual",
+      "title": "Assessment and December 30 documents",
+      "text": "Paid-maintenance branch requires no federal assessment affidavit/NOIH for that year. Small-miner waiver for a mining claim normally requires at least $100 qualifying assessment work per claim in the applicable assessment year, then affidavit and $15/claim by December 30 of the year that assessment year ends. Work is not required in the location assessment year. First transition from paid maintenance to waiver and newly located waiver branches require NOIH by the immediately following December 30, then work during the waived year and affidavit by December 30 following its end. Mill/tunnel waiver uses NOIH, not assessment work. Keep waiver for upcoming year separate from affidavit for ended year.",
+      "sourceIds": [
+        "cfr3834",
+        "cfr3835",
+        "cfr3836",
+        "blm-fixed"
+      ],
+      "section": "3835.14-.15,.31-.33; 3836.11"
+    },
+    {
+      "id": "annual-county",
+      "title": "County annual evidence and special waivers",
+      "text": "Federal annual affidavit/NOIH rules require the county filing made or to be made. Arizona 27-208 permits a sworn annual-work or fee-payment affidavit before December 31; it does not impose a universal annual county fee affidavit on all fee-paying claims. Reconcile county instrument and federal branch for each year. Military, reclamation, denial-of-access, approved deferment and patent-final-certificate cases have distinct 3835.31(d) rules and require individual review; do not auto-assign ordinary small-miner obligations.",
+      "sourceIds": [
+        "az27-208",
+        "cfr3835"
+      ],
+      "section": "27-208; 3835.31(d),.32-.33"
+    },
+    {
+      "id": "work-proof",
+      "title": "Assessment work must qualify",
+      "text": "Keep dated work, location, labor/improvement costs and benefit-to-claim evidence; $100 per claim is a qualifying expenditure requirement, not a $100 BLM payment. Geological/geochemical/geophysical surveys require qualified experts and a detailed county/BLM report, cannot repeat prior surveys, and have two-consecutive/five-total-year limits. AI desk research alone must not be counted as qualifying survey work. Disturbance permissions still apply.",
+      "sourceIds": [
+        "cfr3836"
+      ],
+      "section": "3836.11-.15"
+    },
+    {
+      "id": "receipt",
+      "title": "Filing dates and receipts",
+      "text": "Current mining-specific 3830.5 accepts receipt by due date OR bona fide dispatch/postmark by due date plus receipt at proper office within 15 calendar days (next business day if day 15 is not one). General 1822.11 mail rule is not a substitute for this specific rule. If BLM office is officially closed all last day, 1822.14 allows receipt next open day. Arizona 1-243 excludes first day and handles a last-day holiday. The helper supplies nominal calendar dates only: verify holidays/closures and electronic cutoff with each office, plan early, and never treat export, upload-in-progress, postal tracking or payment alone as a recording receipt.",
+      "sourceIds": [
+        "cfr3830",
+        "cfr1820",
+        "az1-243"
+      ],
+      "section": "3830.5; 1822.11-.14; 1-243"
+    },
+    {
+      "id": "amend",
+      "title": "Amendment versus transfer",
+      "text": "Amendment can correct/clarify, reposition allowed sidelines or reduce size; cannot add owners, transfer, enlarge, revive forfeited claims or change claim type. Record amendment locally then BLM within 90 days; $15 per claim/amendment. Transfer follows state conveyance law; send BLM transfer instrument, claim name/serial and transferee address, $15 per claim per transferee. 3833.32 specifies no universal 90-day transfer deadline; record promptly to keep notice/current ownership accurate. Association transfer to fewer owners has discovery/acreage conditions.",
+      "sourceIds": [
+        "cfr3833",
+        "blm-fees",
+        "az27-202"
+      ],
+      "section": "3833.21-.22,.31-.33"
+    },
+    {
+      "id": "validity",
+      "title": "Recorded is not validated or operationally authorized",
+      "text": "A serial number or accepted fees records the filing, not discovery validity, clear title, access, disturbance approval, occupancy permission or a patent. Surface operations have separate 3809/3715 (BLM), Forest Service or other agency review plus applicable state/county permits. Reclamation responsibility can survive claim relinquishment or forfeiture. Preserve notices and actual agency deadlines; do not promise automatic cures for late filings.",
+      "sourceIds": [
+        "cfr3830",
+        "blm-discovery",
+        "blm-ops"
+      ],
+      "section": "3830.91,.94; 3809/3715 agency guidance"
+    }
+  ],
+  "landBranches": [
+    {
+      "id": "federal_public_domain",
+      "action": "proceed_to_title_and_discovery_review",
+      "text": "Only if locatable mineral estate is open; existing rights and withdrawal terms resolved.",
+      "source_ids": [
+        "blm-locating",
+        "cfr3830"
+      ]
+    },
+    {
+      "id": "federal_acquired",
+      "action": "separate_3500_permit_or_lease_review",
+      "text": "Do not generate a General Mining Law staking packet for acquired minerals.",
+      "source_ids": [
+        "blm-locating"
+      ]
+    },
+    {
+      "id": "srha",
+      "action": "special_pre_entry_process",
+      "text": "For confirmed Stock-Raising Homestead Act surface patents: NOITL with BLM, $40 current processing, separate parcel/owner notices, certified/registered service return receipt and proof to BLM. Wait 30 days after surface-owner service. Complete NOITL starts 90-day segregation; 1280 acres per surface owner/state and 6400/state affiliate limits. Minimal-disturbance entry only; required bond/financial guarantee precedes mineral activity. Timely plan may extend period. No mechanized earthmoving, explosives, toxic materials, roads or drill pads in the limited-entry branch. Follow location/recording rules afterward. The SRHA NOITL is not the annual NOIH.",
+      "source_ids": [
+        "cfr3838",
+        "blm-fixed"
+      ],
+      "sections": "3838.11-.15"
+    },
+    {
+      "id": "other_split_estate",
+      "action": "manual_title_and_access_review",
+      "text": "Identify patent/reservation, owner access and applicable legal route. SRHA procedures are not universal for all private surface.",
+      "source_ids": [
+        "blm-locating",
+        "cfr3830"
+      ]
+    },
+    {
+      "id": "arizona_state_trust",
+      "action": "asld_application_route",
+      "text": "No federal claim staking. ASLD Mineral Exploration Permit or mineral/material lease pathway. Current new MEP and new mineral lease application fee $500 each; rentals, bonds, royalties, surveys and other charges separate. Approved GFOP required for geologic investigation. Gather area/access map and non-State access evidence; lease requires mineral development/cultural/native-plant information. State-surface/federal-mineral split estate may need separate SLUP. Follow ASLD portal and written instrument conditions.",
+      "source_ids": [
+        "asld-app",
+        "asld-faq"
+      ]
+    },
+    {
+      "id": "tribal_private_restricted",
+      "action": "stop_federal_staking_route",
+      "text": "Tribal, private/patented mineral estate and withdrawn/restricted lands require their own owner/agency rights process; do not label available from an empty claim map. Valid-existing-rights disputes or special withdrawal provisions require case-specific review.",
+      "source_ids": [
+        "blm-locating",
+        "cfr3830"
+      ]
+    },
+    {
+      "id": "saleable_or_leasable",
+      "action": "material_contract_or_lease_review",
+      "text": "Common-variety sand/gravel/stone and leasing-act minerals do not become locatable because collection is intended for sale. Classification may require agency mineral examination.",
+      "source_ids": [
+        "cfr3830",
+        "blm-locating"
+      ]
+    }
+  ],
+  "offices": [
+    {
+      "id": "blm_arizona",
+      "name": "BLM Arizona State Office/Public Room",
+      "street": "One North Central Avenue, Suite 800, Phoenix, AZ 85004-4427",
+      "mail": "One North Central Avenue, Suite 800, Phoenix, AZ 85004-4427",
+      "phone": "602-417-9200",
+      "email": "blm_az_asoweb@blm.gov",
+      "portal": "https://mlrs.blm.gov/",
+      "route": "MLRS account, or mail/in person. Maintenance waiver uses original-signature paper route. MLRS redirects payment to Pay.gov.",
+      "electronic_claim_document_verified": true,
+      "source_ids": [
+        "blm-az",
+        "blm-fees",
+        "blm-mlrs"
+      ]
+    },
+    {
+      "id": "pima",
+      "name": "Pima County Recorder",
+      "street": "240 N Stone Avenue, Tucson, AZ 85701",
+      "mail": "PO Box 3145, Tucson, AZ 85702-3145",
+      "phone": "520-724-4350",
+      "email": null,
+      "portal": "https://pimacountyaz-web.tylerhost.net/",
+      "route": "County advertises public self-service online recording and mail/in person. Confirm mining instrument type and electronic execution with portal/recorder. Additional service fees. After 4 p.m. submissions normally processed next business day; verify holidays and current cutoff.",
+      "electronic_claim_document_verified": false,
+      "source_ids": [
+        "pima-route",
+        "pima-faq",
+        "pima-fee"
+      ]
+    },
+    {
+      "id": "santa_cruz",
+      "name": "Santa Cruz County Recorder",
+      "street": "2150 N Congress Drive, Suite 101, Nogales, AZ 85621",
+      "mail": null,
+      "phone": "520-375-7990",
+      "email": "recorder@santacruzcountyaz.gov",
+      "portal": null,
+      "route": "In-person route published. Confirm mail instructions and any electronic vendor route directly before selection. TheCountyRecorder.com subscription is record search, not verified electronic submission. County page and fee sheet disagree on recording cutoff; confirm ahead.",
+      "electronic_claim_document_verified": false,
+      "source_ids": [
+        "sc-route",
+        "sc-fee"
+      ]
+    },
+    {
+      "id": "cochise",
+      "name": "Cochise County Recorder",
+      "street": "1415 Melody Lane, Building B, Bisbee, AZ 85603",
+      "mail": "1415 Melody Lane, Building B, Bisbee, AZ 85603",
+      "phone": "520-432-8350",
+      "email": "recorder@cochise.az.gov",
+      "portal": "https://www.cochise.az.gov/498/Recorder",
+      "route": "County lists third-party e-recording partners including CSC and Simplifile; account, one-off public access, mining document eligibility and vendor fees unverified. Mail/in person fallback.",
+      "electronic_claim_document_verified": false,
+      "source_ids": [
+        "cochise-route",
+        "cochise-fee"
+      ]
+    },
+    {
+      "id": "pinal",
+      "name": "Pinal County Recorder",
+      "street": "31 N Pinal Street, Building E, Florence, AZ 85132",
+      "mail": "PO Box 848, Florence, AZ 85132",
+      "phone": "520-866-6830",
+      "email": "Recorder@pinal.gov",
+      "portal": "https://www.pinal.gov/810/Recorder",
+      "route": "County instructs mail with original and correct check/money order; contact recorder for trusted e-recording partners. Mining document/account support unverified. Mailing address is 2025 official manual; recheck before dispatch.",
+      "electronic_claim_document_verified": false,
+      "source_ids": [
+        "pinal-route",
+        "pinal-contact",
+        "pinal-mail",
+        "az11-475"
+      ]
+    }
+  ],
+  "annualCases": [
+    {
+      "case": "paid_maintenance",
+      "due": "September 1",
+      "document": "claim list + fees",
+      "flpma_document": null
+    },
+    {
+      "case": "first_waiver_after_paid_or_new_location",
+      "due": "September 1 or timely new-recording exception",
+      "document": "3830-2; NOIH due December 30 immediately following waiver; perform assessment in waived year and affidavit due December 30 following end"
+    },
+    {
+      "case": "continuing_small_miner_mining_claim",
+      "due": "September 1",
+      "document": "upcoming-year waiver plus ended-year assessment affidavit by December 30; county counterpart"
+    },
+    {
+      "case": "mill_or_tunnel_small_miner",
+      "due": "September 1",
+      "document": "waiver; annual NOIH by December 30"
+    },
+    {
+      "case": "military_reclamation_denied_access_deferment_patent_final_certificate",
+      "due": null,
+      "document": "manual review 3835.31(d); do not apply standard calculator"
+    }
+  ],
+  "unresolved": [
+    "No actual parcel, discovery, locators, date or county chosen: no filing packet approved.",
+    "Current BLM displayed fee schedule checked, but a later FY2027 fixed-fee notice was not verified; confirm on transaction date.",
+    "County mining instrument acceptance, account terms and exact e-signature/notary requirements require route-specific confirmation.",
+    "Santa Cruz mail/e-record route and conflicting cutoff remain unverified.",
+    "No current holiday/closure calendars loaded: calculator returns nominal dates and conservative planning targets.",
+    "SRHA, special withdrawals, acquired/mineral leases, mills/tunnels and special waivers need agency-specific case review.",
+    "No public supported submission API or iframe contract verified.",
+    "Surface operation and commercial extraction permissions are separate and parcel-specific."
+  ],
+  "routes": [
+    {
+      "id": "blm_arizona",
+      "title": "BLM Arizona State Office/Public Room",
+      "url": "https://mlrs.blm.gov/",
+      "notes": "MLRS account, or mail/in person. Maintenance waiver uses original-signature paper route. MLRS redirects payment to Pay.gov. Phone: 602-417-9200. Street: One North Central Avenue, Suite 800, Phoenix, AZ 85004-4427 Mailing address: One North Central Avenue, Suite 800, Phoenix, AZ 85004-4427",
+      "electronicClaimDocumentVerified": true
+    },
+    {
+      "id": "pima",
+      "title": "Pima County Recorder",
+      "url": "https://pimacountyaz-web.tylerhost.net/",
+      "notes": "County advertises public self-service online recording and mail/in person. Confirm mining instrument type and electronic execution with portal/recorder. Additional service fees. After 4 p.m. submissions normally processed next business day; verify holidays and current cutoff. Phone: 520-724-4350. Street: 240 N Stone Avenue, Tucson, AZ 85701 Mailing address: PO Box 3145, Tucson, AZ 85702-3145",
+      "electronicClaimDocumentVerified": false
+    },
+    {
+      "id": "santa_cruz",
+      "title": "Santa Cruz County Recorder",
+      "url": "https://santacruzcountyaz.gov/287/Recorder",
+      "notes": "In-person route published. Confirm mail instructions and any electronic vendor route directly before selection. TheCountyRecorder.com subscription is record search, not verified electronic submission. County page and fee sheet disagree on recording cutoff; confirm ahead. Phone: 520-375-7990. Street: 2150 N Congress Drive, Suite 101, Nogales, AZ 85621",
+      "electronicClaimDocumentVerified": false
+    },
+    {
+      "id": "cochise",
+      "title": "Cochise County Recorder",
+      "url": "https://www.cochise.az.gov/498/Recorder",
+      "notes": "County lists third-party e-recording partners including CSC and Simplifile; account, one-off public access, mining document eligibility and vendor fees unverified. Mail/in person fallback. Phone: 520-432-8350. Street: 1415 Melody Lane, Building B, Bisbee, AZ 85603 Mailing address: 1415 Melody Lane, Building B, Bisbee, AZ 85603",
+      "electronicClaimDocumentVerified": false
+    },
+    {
+      "id": "pinal",
+      "title": "Pinal County Recorder",
+      "url": "https://www.pinal.gov/810/Recorder",
+      "notes": "County instructs mail with original and correct check/money order; contact recorder for trusted e-recording partners. Mining document/account support unverified. Mailing address is 2025 official manual; recheck before dispatch. Phone: 520-866-6830. Street: 31 N Pinal Street, Building E, Florence, AZ 85132 Mailing address: PO Box 848, Florence, AZ 85132",
+      "electronicClaimDocumentVerified": false
+    }
+  ],
+  "integrations": {
+    "implementation": "file exports, external portal links and receipt import; no live integration was built or exercised",
+    "mlrs": {
+      "account_required": true,
+      "new_claims_supported_by_documentation": true,
+      "waiver_online": false,
+      "payment_handoff": "Pay.gov",
+      "help": "https://mlrs.blm.gov/s/help-center",
+      "supported_public_submission_api": "not_found_in_reviewed_official_documentation",
+      "embedding": "not_verified; use external browser link"
+    },
+    "counties": {
+      "generic_public_api": "not_verified",
+      "supported_document_type_required": true,
+      "vendor_contracts": "unknown; no credentials or accounts tested"
+    },
+    "gis": {
+      "purpose": "read-only research context",
+      "limitation": "Published ArcGIS layers are not a claim-submission API or conclusive parcel-title examination"
+    },
+    "automation": {
+      "actual_submissions": false,
+      "actual_payments": false,
+      "contacts_sent": false,
+      "government_test_transactions": false
+    }
+  },
+  "workflow": [
+    {
+      "id": "research",
+      "label": "Screen land and mineral",
+      "action": "Save title/claim/withdrawal evidence and selected branch; unresolved land status blocks field location."
+    },
+    {
+      "id": "eligibility",
+      "label": "Confirm locators",
+      "action": "Complete legal identities, citizenship/entity basis, agency authority and association/related-party checks."
+    },
+    {
+      "id": "discovery_review",
+      "label": "Review discovery and type",
+      "action": "Describe actual discovery evidence, mineral classification and dimensions; unresolved validity is visible, never auto-certified."
+    },
+    {
+      "id": "field_location",
+      "label": "Post and monument",
+      "action": "Export field checklist; user records actual posting/location date, monument measurements/photos and boundary observations."
+    },
+    {
+      "id": "draft",
+      "label": "Build packet",
+      "action": "Generate notice, map brief, fee worksheet and separate county/BLM submission checklists with sources. Missing legal description or signatures blocks review."
+    },
+    {
+      "id": "review_ready",
+      "label": "Review exact packet",
+      "action": "Display rendered documents, claimant data, actual dates, confirmed fees, county route, unresolved conditions and file hashes."
+    },
+    {
+      "id": "reviewed",
+      "label": "User approved packet",
+      "action": "Record explicit approval against packet hash and action; edits invalidate approval."
+    },
+    {
+      "id": "handoff",
+      "label": "Open official route",
+      "action": "Launch approved portal in separate browser or export printable mail packet. Do not embed credentials or proxy payment."
+    },
+    {
+      "id": "submitted_pending",
+      "label": "Track submission",
+      "action": "Store submission evidence and fees separately for county/BLM; rejected/pending documents remain outstanding."
+    },
+    {
+      "id": "recorded",
+      "label": "Record each receipt",
+      "action": "Store county instrument/date, BLM case serial/acknowledgment and payment receipts; compare accepted packet to reviewed version."
+    },
+    {
+      "id": "maintenance",
+      "label": "Maintain annual calendar",
+      "action": "Track each assessment year, payment/waiver route, qualifying work, county and federal documents, receipts and agency notices."
+    },
+    {
+      "id": "change",
+      "label": "Amend, transfer or close",
+      "action": "Generate action-specific draft and checklist; require current records and fresh packet approval. Retain immutable history."
+    }
+  ]
+}

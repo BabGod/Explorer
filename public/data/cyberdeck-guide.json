@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-18",
+  "timezone": "America/Phoenix",
+  "title": "Explorer Cyberdeck construction notebook",
+  "summary": "First prove the offline trip pack on an existing portable PC. Select a custom build only after screen, weather protection, runtime and receiver needs are measured. No hardware is assumed owned, ordered or field tested.",
+  "approaches": [
+    {
+      "id": "portable-pc",
+      "title": "Existing portable PC pilot",
+      "detail": "Lowest commitment when suitable hardware is already available: retain its supported OS, battery and charger; load the offline pack first, then optionally run the full local dashboard. Record the real model, battery health, screen readability and storage. Ownership is still unknown until you enter it.",
+      "tradeoff": "Larger or less weather resistant than desired; outdoors usability and runtime require measurement.",
+      "sourceIds": [
+        "node",
+        "secure",
+        "gps"
+      ]
+    },
+    {
+      "id": "pi5",
+      "title": "Optional Pi 5 + 7-inch Touch Display 2",
+      "detail": "A documented desktop-Linux candidate for a later build, not a shopping recommendation. The 7-inch display is 720 × 1280 and supports Pi 5 with the correct supplied display cable. Board RAM, case, cooler, receiver and commercial power product remain unselected.",
+      "tradeoff": "Requires assembly, OS installation, input-device planning and physical power/thermal testing. The display and bare board are not a weatherproof product.",
+      "sourceIds": [
+        "display",
+        "pi-start",
+        "pi-power"
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other portable computer",
+      "detail": "Use the actual manufacturer documentation to verify OS, browser, power, external receiver and case support. A browser-only device may open the HTML pack but cannot necessarily run the Node dashboard.",
+      "tradeoff": "Record compatibility evidence before changing any task to completed.",
+      "sourceIds": [
+        "node",
+        "geo"
+      ]
+    }
+  ],
+  "parts": {
+    "portable-pc": [
+      {
+        "name": "Existing portable PC — enter actual model",
+        "quantity": 1,
+        "compatibility": "Supported Windows/Linux, modern browser; Node 24 only needed for full dashboard.",
+        "sourceUrl": "https://nodejs.org/en/download"
+      },
+      {
+        "name": "Manufacturer-approved charger / power product",
+        "quantity": 1,
+        "compatibility": "Match the actual computer input specification and cable; verify measured runtime.",
+        "sourceUrl": ""
+      },
+      {
+        "name": "Protective carrying / working arrangement",
+        "quantity": 1,
+        "compatibility": "Confirm ventilation, cable strain relief, drop protection and screen access; no weather rating assumed.",
+        "sourceUrl": ""
+      },
+      {
+        "name": "Separate backup / transfer storage",
+        "quantity": 1,
+        "compatibility": "Sufficient measured capacity; safe eject; maintain another copy away from the field device.",
+        "sourceUrl": ""
+      }
+    ],
+    "pi5": [
+      {
+        "name": "Raspberry Pi 5 — RAM variant unselected",
+        "quantity": 1,
+        "compatibility": "Confirm current OS support, RAM requirement and connector access against actual workload.",
+        "sourceUrl": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html"
+      },
+      {
+        "name": "7-inch Raspberry Pi Touch Display 2 kit",
+        "quantity": 1,
+        "compatibility": "Use supplied 22-to-15-way FFC for Pi 5 and supplied power harness exactly as official guide shows. Confirm included mounting screws before buying extras.",
+        "sourceUrl": "https://www.raspberrypi.com/documentation/accessories/touch-display-2.html"
+      },
+      {
+        "name": "Compatible enclosure, mounting and cooling assembly",
+        "quantity": 1,
+        "compatibility": "Unselected; confirm board/display fit, cooler clearance, ventilation, connectors and fastener depth. A closed box may trap heat.",
+        "sourceUrl": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html"
+      },
+      {
+        "name": "Compatible commercial power supply",
+        "quantity": 1,
+        "compatibility": "Follow Pi 5 power and USB-peripheral budget documentation. Select a commercial portable product only after confirming output profile and attached load; no cell packs or DIY wiring.",
+        "sourceUrl": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#power-supply"
+      },
+      {
+        "name": "microSD boot storage — capacity unselected",
+        "quantity": 1,
+        "compatibility": "Official desktop OS guidance starts at 32 GB; actual map/photo/backup storage must be calculated separately.",
+        "sourceUrl": "https://www.raspberrypi.com/documentation/computers/getting-started.html"
+      },
+      {
+        "name": "Temporary keyboard / pointing device",
+        "quantity": 1,
+        "compatibility": "Needed for setup/recovery; verify USB power budget and port availability.",
+        "sourceUrl": "https://www.raspberrypi.com/documentation/computers/getting-started.html"
+      },
+      {
+        "name": "Separate backup / transfer storage",
+        "quantity": 1,
+        "compatibility": "Choose after estimating data; keep a second copy apart from the field device.",
+        "sourceUrl": ""
+      }
+    ]
+  },
+  "tools": [
+    "Existing portable-PC pilot: working charger, appropriate USB transfer device/cable, notebook for observations; avoid buying assembly tools before the approach is selected.",
+    "Pi candidate: small Phillips screwdriver appropriate for supplied M2.5 screws, clean nonconductive work surface, access to the official connector diagrams, microSD reader and a separate setup computer.",
+    "Useful optional diagnostic equipment: a manufacturer-compatible USB power meter, only if it supports the exact negotiated power profile without changing operation. Record readings; do not infer runtime from a power-bank marketing mAh figure."
+  ],
+  "steps": [
+    {
+      "id": "requirements",
+      "title": "1. Set requirements and prove the portable pack",
+      "requires": [],
+      "detail": "Enter owner, budget ceiling, screen/size, target hours, connectivity, owned parts and mounting needs. Create a real trip in Explorer; export its offline HTML pack and open it on an existing portable computer. Switch network off and confirm dossier text, embedded map and field-log capture before selecting a custom build.",
+      "sourceIds": []
+    },
+    {
+      "id": "inventory",
+      "title": "2. Record actual parts and compatibility",
+      "requires": [
+        "requirements"
+      ],
+      "detail": "Select an approach, add candidate parts, then replace generic names with exact models. Check every connector, power profile, included cable, case/cooler clearance and storage capacity. Enter dated seller/manufacturer sources only when pricing is known. A candidate BOM is not an order.",
+      "sourceIds": [
+        "display",
+        "pi-power"
+      ]
+    },
+    {
+      "id": "bench",
+      "title": "3. Assemble and bench-check safely",
+      "requires": [
+        "inventory"
+      ],
+      "detail": "Portable PC: inspect condition, approved power and mounting without altering battery wiring. Pi: with all power disconnected, follow the display guide for mounting and cable orientation; fit compatible cooling/case using their own instructions. Verify strain relief and ventilation before power. Use commercial power products; no improvised cell wiring, charging circuit or bare battery assembly.",
+      "sourceIds": [
+        "display",
+        "pi-power"
+      ]
+    },
+    {
+      "id": "os",
+      "title": "4. Prepare a supported operating system",
+      "requires": [
+        "bench"
+      ],
+      "detail": "Portable PC: retain its supported OS and install updates before the trip. Pi: use official Raspberry Pi Imager on a setup computer; select the exact board and current supported desktop OS, confirm the target storage device before writing, and follow first boot. Establish keyboard/touch and shutdown operation on bench power before enclosure work.",
+      "sourceIds": [
+        "pi-start"
+      ]
+    },
+    {
+      "id": "install",
+      "title": "5. Install the optional full dashboard",
+      "requires": [
+        "os"
+      ],
+      "detail": "Use the official Node 24 LTS distribution for the device architecture (Windows installer or Linux ARM64 for a Pi 5); check the release verification instructions. Copy the Explorer application source plus public and lib folders to the field computer. Read its README. Run node server.mjs from that folder, then open http://127.0.0.1:48765. No dependency install or automatic service is required. Keep this computer's API secrets out of transferred copies.",
+      "sourceIds": [
+        "node",
+        "secure"
+      ]
+    },
+    {
+      "id": "data",
+      "title": "6. Load research, maps and photos",
+      "requires": [
+        "install"
+      ],
+      "detail": "Use a dedicated writable local data directory through EXPLORER_DATA_DIR when needed; exports can use EXPLORER_EXPORT_DIR. On Windows keep local app/data on G:\\AI where available; on a separate Linux device choose its own writable storage. Export a JSON backup from Explorer and import through Settings only after reviewing overwrite scope. Copy trip packs and photo originals; open every required file without internet. Never copy an actively changing state directory as a backup.",
+      "sourceIds": []
+    },
+    {
+      "id": "location",
+      "title": "7. Verify the chosen location path",
+      "requires": [
+        "data"
+      ],
+      "detail": "Document receiver model and vendor OS/driver support. Test in open sky with network disabled. Browser geolocation can use several sources; a successful reading alone does not establish USB GNSS or satellite-only operation. This workspace reads browser samples and imports checksum-valid active RMC logs. It does not implement a live serial GNSS bridge. If the device needs one, record that integration as unresolved and use an independently tested navigation tool.",
+      "sourceIds": [
+        "geo",
+        "gps",
+        "nmea"
+      ]
+    },
+    {
+      "id": "pack",
+      "title": "8. Prepare and load each weekend pack",
+      "requires": [
+        "location"
+      ],
+      "detail": "Before leaving: revisit permissions, claims, route, forecast and drive time; export the selected trip with its current dossier, kit and source dates. Copy HTML, backup and any licensed detailed maps to the actual device and separate storage. Disconnect Wi-Fi/mobile data, restart the browser and open the files. The regional USGS image provides context; it does not supply detailed road routing, legal boundaries or a satellite basemap.",
+      "sourceIds": [
+        "usgs",
+        "blm",
+        "forest"
+      ]
+    },
+    {
+      "id": "backup",
+      "title": "9. Exercise update and recovery",
+      "requires": [
+        "pack"
+      ],
+      "detail": "Before updating app/OS/research, export a JSON backup with attachments and retain the last tested app/pack. Stop the local server cleanly before replacing application files. Reopen after update and verify records, photos and exports. Restore into a separate test data directory to verify recovery without overwriting the working copy. After a trip, import reviewed field records, reconcile photos and create another backup.",
+      "sourceIds": []
+    },
+    {
+      "id": "field",
+      "title": "10. Record physical outdoor tests",
+      "requires": [
+        "backup"
+      ],
+      "detail": "Use the exact device, screen setting, case, receiver and power product. Record actual duration, ambient conditions and observed failures. Check Arizona sun readability, touch with practical gloves, dust control, cable movement, storage, navigation fallback and a safe shutdown. Stay within manufacturer temperature/environment limits; do not leave a battery device cooking in a vehicle. Do not call simulated or desktop tests a field validation.",
+      "sourceIds": [
+        "forest",
+        "gps"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "cold-boot",
+      "title": "Cold boot / local dashboard",
+      "detail": "Reboot the actual device, open the saved pack; if using the dashboard start Node and verify local state persists through reload. Record OS, Node version and model."
+    },
+    {
+      "id": "offline-pack",
+      "title": "Offline pack / map / photo access",
+      "detail": "Turn network connections off. Open the actual exported trip HTML and saved photos, inspect the embedded regional map, add a test field note and save its export. Record which detailed navigation map remains separate."
+    },
+    {
+      "id": "location",
+      "title": "Receiver and offline position",
+      "detail": "On real hardware in open sky with internet disabled, identify the provider path and compare a reading to a known safe location. Log reported accuracy and acquisition time. If provider cannot be verified, record failed/unresolved; a browser sample is not proof of GNSS."
+    },
+    {
+      "id": "lost-fix",
+      "title": "Absent / stale fix behavior",
+      "detail": "Wait beyond 60 seconds after a sample or remove receiver availability. Confirm the UI marks it stale/absent/recorded and never invents movement. Confirm the independent navigation fallback works."
+    },
+    {
+      "id": "power",
+      "title": "Measured runtime and power behavior",
+      "detail": "Run the actual brightness, receiver, map and enclosure workload for the target duration, recording elapsed hours and battery state. Observe undervoltage, resets, heating and charging limitations. No runtime is inferred from rated capacity alone."
+    },
+    {
+      "id": "visibility",
+      "title": "Outdoor screen / dust / heat / handling",
+      "detail": "At safe ambient conditions within all manufacturer limits, check sunlight readability, touch, mounting and cable handling. Record conditions and changes needed; do not perform water or dust ingress experiments on unrated hardware."
+    },
+    {
+      "id": "backup-restore",
+      "title": "Independent backup restore",
+      "detail": "Export state/photos and recover in an isolated test data directory. Compare record counts and open photos/pack; keep a second copy off the field device."
+    },
+    {
+      "id": "shutdown",
+      "title": "Shutdown / storage integrity",
+      "detail": "Stop the dashboard cleanly and shut down the OS before removing power. Restart and verify saved records, last export and storage remain intact. Record recovery steps for interrupted operation."
+    }
+  ],
+  "storageNotes": [
+    "Measure several real exported packs and full-resolution photos. Enter decimal MB (1,000,000 bytes) and GB; count map bytes only if they are additional to the measured packs, to avoid counting embedded images twice.",
+    "The calculation includes the entered number of extra backup copies. Copies on the same device consume capacity but do not protect against losing that device; plan a separate physical backup.",
+    "Map scope, desired offline zoom levels and licenses determine size. Do not bulk-download arbitrary online map tiles. Use authorized products, preserve attribution, and test source coverage while offline.",
+    "Runtime is a measured test result. Screen brightness, GNSS, CPU, USB devices, power conversion and temperature affect it; capacity labels do not establish usable field hours."
+  ],
+  "gnssNotes": [
+    "A GNSS receiver receives satellite positioning signals; receiving a fix is not an internet connection or a satellite messaging capability. Separate emergency communication requires separate equipment/service and testing.",
+    "Browser permission and a secure context are required. Loopback localhost is potentially trustworthy; browser and OS location-provider support still varies. Plain HTTP on a LAN address is not the same setup.",
+    "One-shot browser readings are labelled provider-unverified and become stale after 60 seconds. Imported NMEA logs are dated historical records, never a live track. No receiver, antenna, driver or outdoor reception has been physically tested by this release.",
+    "RMC import accepts a bounded text log, validates checksums and active status, and rejects malformed/void positions. A receiver's estimated or dead-reckoned mode is not promoted to satellite evidence."
+  ],
+  "sources": [
+    {
+      "id": "display",
+      "title": "Raspberry Pi Touch Display 2 documentation",
+      "url": "https://www.raspberrypi.com/documentation/accessories/touch-display-2.html",
+      "agency": "Raspberry Pi",
+      "checkedOn": "2026-11-18",
+      "scope": "7-inch display dimensions, resolution, cable and assembly instructions; candidate hardware only."
+    },
+    {
+      "id": "pi-start",
+      "title": "Raspberry Pi getting started",
+      "url": "https://www.raspberrypi.com/documentation/computers/getting-started.html",
+      "agency": "Raspberry Pi",
+      "checkedOn": "2026-11-18",
+      "scope": "Imager, OS setup and desktop storage baseline."
+    },
+    {
+      "id": "pi-power",
+      "title": "Raspberry Pi computer hardware / power supply",
+      "url": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#power-supply",
+      "agency": "Raspberry Pi",
+      "checkedOn": "2026-11-18",
+      "scope": "Power selection and hardware-specific compatibility; select exact product later."
+    },
+    {
+      "id": "node",
+      "title": "Official Node.js download",
+      "url": "https://nodejs.org/en/download",
+      "agency": "Node.js",
+      "checkedOn": "2026-11-18",
+      "scope": "Node 24 LTS distribution; app currently verified with Node 24.22.3."
+    },
+    {
+      "id": "geo",
+      "title": "Geolocation API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API",
+      "agency": "MDN",
+      "checkedOn": "2026-11-18",
+      "scope": "Permission and implementation/provider behavior."
+    },
+    {
+      "id": "secure",
+      "title": "Secure contexts",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts",
+      "agency": "MDN",
+      "checkedOn": "2026-11-18",
+      "scope": "Localhost and potentially trustworthy origins."
+    },
+    {
+      "id": "gps",
+      "title": "GPS accuracy",
+      "url": "https://www.gps.gov/gps-accuracy",
+      "agency": "GPS.gov",
+      "checkedOn": "2026-11-18",
+      "scope": "Reception limitations and positioning uncertainty."
+    },
+    {
+      "id": "nmea",
+      "title": "u-blox F9 HPG 1.51 interface description",
+      "url": "https://content.u-blox.com/sites/default/files/documents/u-blox-F9-HPG-1.51_InterfaceDescription_UBXDOC-963802114-13124.pdf",
+      "agency": "u-blox",
+      "checkedOn": "2026-11-18",
+      "scope": "Indexed primary RMC structure/status/checksum reference; PDF direct fetch timed out. Not a receiver purchase recommendation."
+    },
+    {
+      "id": "usgs",
+      "title": "USGS National Map terms of use",
+      "url": "https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map",
+      "agency": "USGS",
+      "checkedOn": "2026-11-18",
+      "scope": "Root application's regional-map source and attribution; licenses for additional products checked separately."
+    },
+    {
+      "id": "blm",
+      "title": "Rockhounding on public lands",
+      "url": "https://www.blm.gov/programs/recreation/rockhounding",
+      "agency": "Bureau of Land Management",
+      "checkedOn": "2026-11-18",
+      "scope": "General personal-use guidance and exclusions; no site/commercial permission."
+    },
+    {
+      "id": "forest",
+      "title": "Know before you go",
+      "url": "https://www.fs.usda.gov/visit/know-before-you-go",
+      "agency": "US Forest Service",
+      "checkedOn": "2026-11-18",
+      "scope": "General outdoor preparation, weather and mine hazards; kit quantities require actual conditions."
+    }
+  ]
+}

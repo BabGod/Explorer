@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "enabled": false,
+  "host": "replace-with-enrolled-pc.netbird.cloud",
+  "bindAddress": "ACTUAL_PC_MESH_IPV4",
+  "port": 48767,
+  "interfaceName": "ACTUAL_NETBIRD_INTERFACE",
+  "netbirdExecutable": "G:/AI/Tools/NetBird/0.83.1/netbird.exe",
+  "pcPublicKey": "ACTUAL_PC_PUBLIC_KEY",
+  "devices": [
+    {
+      "id": "braeden-phone",
+      "label": "Braeden",
+      "role": "owner",
+      "ip": "ACTUAL_PHONE1_MESH_IPV4",
+      "publicKey": "ACTUAL_PHONE1_PUBLIC_KEY"
+    },
+    {
+      "id": "roommate-phone",
+      "label": "Roommate",
+      "role": "member",
+      "ip": "ACTUAL_PHONE2_MESH_IPV4",
+      "publicKey": "ACTUAL_PHONE2_PUBLIC_KEY"
+    }
+  ],
+  "tls": {
+    "cert": "remote/tls/CREATED_BY_SETUP/server-cert.pem",
+    "key": "remote/tls/CREATED_BY_SETUP/server-key.pem"
+  }
+}

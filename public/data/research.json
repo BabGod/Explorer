@@ -1,0 +1,1213 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-18",
+  "title": "Explorer · southern Arizona evidence index",
+  "scope": "Six bounded desk-research leads. Zero verified collecting destinations. District labels are regional orientation only.",
+  "sources": [
+    {
+      "id": "usgs-b582",
+      "title": "Mineral deposits of the Santa Rita and Patagonia Mountains, Arizona",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/bul/0582/report.pdf",
+      "published": "1915",
+      "accessed": "2026-11-18",
+      "kind": "Historical report",
+      "notes": "Schrader with Hill. Foundation reviewed printed pp. 91, 98, 245–248. Historical ore observations, not modern collecting rights.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "upstreamSourceId": "usgs-b582",
+      "verificationMethod": "Original page evidence in validated upstream draft, corroborated with agency metadata/search excerpts. Full PDF web retrieval returned 403 in this app pass."
+    },
+    {
+      "id": "usgs-b1355",
+      "title": "Placer gold deposits of Arizona • Bulletin 1355",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/bul/1355/report.pdf",
+      "published": "1972",
+      "accessed": "2026-11-18",
+      "kind": "Historical compilation",
+      "notes": "Johnson. Greaterville pp. 35–37; compiles earlier accounts, which are not independent discoveries.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "upstreamSourceId": "usgs-b1355",
+      "verificationMethod": "Original page evidence in validated upstream draft, corroborated with agency metadata/search excerpts. Full PDF web retrieval returned 403 in this app pass."
+    },
+    {
+      "id": "usgs-b430a",
+      "title": "Notes on the placer deposits of Greaterville, Arizona",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/bul/0430a/report.pdf",
+      "published": "1910",
+      "accessed": "2026-11-18",
+      "kind": "Original field report",
+      "notes": "J. M. Hill; observations made in March 1909. Printed pp. 11 onward. Old transport descriptions are not current routes.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-c1103b",
+      "title": "McKelvey Forum 1994 • Guidebook for field trips",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/circ/1994/1103b/report.pdf",
+      "published": "1994",
+      "accessed": "2026-11-18",
+      "kind": "Geological guidebook",
+      "notes": "Greaterville Figure 1, printed p. 54: adapted placer locations carry correlation uncertainty; Harshaw discussion p. 32.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-b1312a",
+      "title": "Structural control of geochemical anomalies in the Greaterville mining district",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/b1312A",
+      "published": "1970",
+      "accessed": "2026-11-18",
+      "kind": "Geological report / map lead",
+      "notes": "Drewes. Bibliographic follow-up: report and Plate 1 listed; detailed target polygons have not been interpreted.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-of966",
+      "title": "Geologic map of the Silver Bell and West Silver Bell mountains",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/ofr966",
+      "published": "1996",
+      "accessed": "2026-11-18",
+      "kind": "Geological map",
+      "notes": "Sawyer. Abstract reviewed for porphyry copper / caldera-margin context; not a specimen or access study.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-b529",
+      "title": "The enrichment of sulphide ores • Bulletin 529",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/bul/0529/report.pdf",
+      "published": "1913",
+      "accessed": "2026-11-18",
+      "kind": "Historical synthesis",
+      "notes": "Silverbell account, printed p. 197, distinguishes contact, disseminated and vein deposits. Reports occasional wulfenite; does not establish collectible crystals.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-silverbell-position",
+      "title": "Late Cretaceous paleomagnetism and clockwise rotation of the Silver Bell Mountains",
+      "agency": "U.S. Geological Survey / authors' journal article",
+      "url": "https://pubs.usgs.gov/publication/70016003",
+      "published": "1989",
+      "accessed": "2026-11-18",
+      "kind": "Regional geological study",
+      "notes": "Hagstrum & Sawyer. Abstract uses 32.3° N, 248.5° E for the regional study area; longitude converted to −111.5°. Used only as an overview anchor.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-of4314",
+      "title": "Copper deposits in the Old Hat mining district, Pima County, Arizona",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/of/1943/0014/report.pdf",
+      "published": "1943",
+      "accessed": "2026-11-18",
+      "kind": "Original field report",
+      "notes": "Peterson & Creasey. Introduction describes rugged terrain and copper investigation. Historical road mileage is not a present route assessment.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-c858c",
+      "title": "Preliminary Metallogenic Map of North America: A Listing of Deposits by Commodity",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/circ/1987/0858c/report.pdf",
+      "published": "1987",
+      "accessed": "2026-11-18",
+      "kind": "Regional deposit catalogue",
+      "notes": "Printed p. 47 lists Helvetia and Old Hat regional coordinates. These low-resolution map positions are not collecting waypoints.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-of90276",
+      "title": "Preliminary mineral resource assessment of the Tucson and Nogales quadrangles",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/of/1990/0276/report.pdf",
+      "published": "1990",
+      "accessed": "2026-11-18",
+      "kind": "Regional assessment and mine catalogue",
+      "notes": "Appendix, printed p. 107, entry 274 lists Arivaca Creek placer, Au/Ag, 31°35′29″ N / 111°21′30″ W. Existence of an entry does not imply viable field material.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-mf2320",
+      "title": "Geologic map of the Arivaca quadrangle and vicinity",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/mf2320",
+      "published": "1996",
+      "accessed": "2026-11-18",
+      "kind": "Geological map lead",
+      "notes": "Drewes. Publication metadata verified; detailed units and site-scale search zones not yet interpreted.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-mr34",
+      "title": "Silver in the United States, exclusive of Alaska and Hawaii",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/mr/34/report.pdf",
+      "published": "1962",
+      "accessed": "2026-11-18",
+      "kind": "Regional district catalogue",
+      "notes": "Harshaw entry 37, 31°28′ N / 110°44′ W. Symbols represent approximate district centers; no legal boundary meaning.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "azgs-helvetia-history",
+      "title": "History of Helvetia-Rosemont Mining District, Pima County, Arizona",
+      "agency": "Arizona Geological Survey",
+      "url": "https://library.azgs.arizona.edu/item/AGCR-1552427939083-312",
+      "published": "2014",
+      "accessed": "2026-11-18",
+      "kind": "Archive report",
+      "notes": "Briggs, CR-14-D. Historical identity / alias cross-check. AZGS record carries CC BY-NC-SA 4.0; no report copy or image is embedded.",
+      "offlineRights": "Link and original short catalogue description only. Source license: CC BY-NC-SA 4.0; do not bundle copyrighted images/report for a commercial pack without appropriate rights.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "azgs-mininginfo",
+      "title": "Arizona Mine Data",
+      "agency": "Arizona Geological Survey",
+      "url": "https://mininginfo.azgs.arizona.edu/",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Archive portal",
+      "notes": "Current JavaScript archive. Individual mine files still require a focused search; do not count this portal as specimen evidence.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "upstreamSourceId": "azgs-mininginfo",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "azgs-move",
+      "title": "New AZGS minedata site is up!",
+      "agency": "Arizona Geological Survey",
+      "url": "https://azgs.arizona.edu/news/new-azgs-minedata-site",
+      "published": "2025-08-05",
+      "accessed": "2026-11-18",
+      "kind": "Agency notice",
+      "notes": "Confirms the current mininginfo address after the 2025 move.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "upstreamSourceId": "azgs-minedata-move",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "azgs-pubs",
+      "title": "Publications, maps and data",
+      "agency": "Arizona Geological Survey",
+      "url": "https://azgs.arizona.edu/pubs",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Source directory",
+      "notes": "Directory for original reports and maps. No locality or access assertion.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "upstreamSourceId": "azgs-pubs",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "azgs-gold",
+      "title": "Gold Prospecting in Arizona",
+      "agency": "Arizona Geological Survey",
+      "url": "https://azgs.arizona.edu/mineral-resources/mining-arizona/gold-prospecting",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Agency bibliography",
+      "notes": "Gold-report bibliography. Some legacy archive links remain; use Arizona Mine Data's current address.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "upstreamSourceId": "azgs-gold",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "azgs-resources",
+      "title": "Arizona Mineral Resources",
+      "agency": "Arizona Geological Survey",
+      "url": "https://azgs.arizona.edu/mapping-mineral-resources/arizona-mineral-resources",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Regional context",
+      "notes": "Statewide resource context does not show currently collectible specimens.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "upstreamSourceId": "azgs-mineral-resources",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "azgs-b120",
+      "title": "Gold and copper deposits near Payson, Arizona • Bulletin 120",
+      "agency": "Arizona Bureau of Mines / AZGS",
+      "url": "https://data.azgs.arizona.edu/api/v1/collections/AGSB-1552430835864-442/BULL_120_Au_Cu_Payson_OCR.pdf",
+      "published": "1925",
+      "accessed": "2026-11-18",
+      "kind": "Mineral-description reference",
+      "notes": "Printed p. 26 used only for general visual descriptions of azurite, malachite and chrysocolla, not as a Tucson locality source.",
+      "offlineRights": "Short original mineral descriptions only; report and images not bundled. Arizona state-source rights require separate review before copying report content.",
+      "metadataUrl": "https://ngmdb.usgs.gov/Prodesc/proddesc_100029.htm",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-gold-id",
+      "title": "What is Fool's Gold?",
+      "agency": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/faqs/what-fools-gold",
+      "published": "2022-11-09",
+      "accessed": "2026-11-18",
+      "kind": "Mineral identification",
+      "notes": "Gold versus pyrite, chalcopyrite and mica; field tests are suggestive, and may damage a specimen.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-silver",
+      "title": "Silver • Geochemical and Mineralogical Maps for Soils",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/sir/2017/5118/elements/Silver/Ag_txt.html",
+      "published": "2017",
+      "accessed": "2026-11-18",
+      "kind": "Mineral / commodity context",
+      "notes": "Silver may occur as native metal, an alloy, discrete minerals, or within other ores. A silver commodity record does not identify a native-silver specimen.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-gemstones",
+      "title": "Natural Gemstones • Mineral gemstones",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/gip/gemstones/mineral.html",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Mineral reference",
+      "notes": "General mineral reference; not evidence for any Explorer research area.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "blm-rockhounding",
+      "title": "Rockhounding on Public Lands",
+      "agency": "Bureau of Land Management",
+      "url": "https://www.blm.gov/programs/recreation/rockhounding",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Collecting guidance",
+      "notes": "General noncommercial collecting guidance has exclusions. It does not authorize stock collection for Artisan Stones.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "upstreamSourceId": "blm-rockhounding",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "blm-mlrs",
+      "title": "Mineral & Land Records System",
+      "agency": "Bureau of Land Management",
+      "url": "https://www.blm.gov/services/land-records/mlrs",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Claim / land-records portal",
+      "notes": "Entry point only. No parcel search, claimant permission or title determination performed.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "coronado-mvum",
+      "title": "Coronado Motor Vehicle Use Maps",
+      "agency": "USDA Forest Service",
+      "url": "https://www.fs.usda.gov/r03/coronado/maps-guides/motor-vehicle-use-maps",
+      "published": "2026-05-18",
+      "accessed": "2026-11-18",
+      "kind": "Road legality guidance",
+      "notes": "Acquire current MVUM and closures. Forest Service warns Avenza map updates ended after April 2026; route legality does not establish physical truck suitability.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "upstreamSourceId": "coronado-mvum",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "flux-order",
+      "title": "Flux Canyon Closure • Order 03-05-03-26-012",
+      "agency": "USDA Forest Service",
+      "url": "https://www.fs.usda.gov/r03/coronado/alerts/flux-canyon-closure",
+      "published": "2026-10-02",
+      "accessed": "2026-11-18",
+      "kind": "Dated road restriction",
+      "notes": "Notice lists Oct 1–Nov 30, 2026; specified roads only, not the whole Harshaw district. Recheck rescission/replacement and signed map before travel.",
+      "offlineRights": "Original Explorer summary and citation only. Linked source content is not cached or represented as current offline data.",
+      "upstreamSourceId": "flux-order-2026",
+      "verificationMethod": "Agency page opened; reviewed scope stated in notes."
+    },
+    {
+      "id": "usgs-harshaw-soils",
+      "title": "Survey of metals in soils and associated endemic plants across the historic Harshaw Mining District",
+      "agency": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/data/survey-metals-soils-and-associated-endemic-plants-across-historic-harshaw-mining-district",
+      "published": "2022-03-31",
+      "accessed": "2026-11-18",
+      "kind": "Environmental research",
+      "notes": "Mine waste and associated soils were sampled; not a collecting study. Avoid disturbing mine waste or creating dust. Data release marked CC0.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    },
+    {
+      "id": "usgs-rights",
+      "title": "USGS Publications Warehouse FAQ",
+      "agency": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/documentation/faq",
+      "published": null,
+      "accessed": "2026-11-18",
+      "kind": "Rights guidance",
+      "notes": "USGS-produced material generally public domain, with exceptions for credited third-party content. No agency logos, report images or map tiles redistributed here.",
+      "offlineRights": "Only Explorer's short attributed summary is embedded. USGS-authored material is generally public domain; inspect individual credited images before redistribution. Full source remains an online link.",
+      "verificationMethod": "Agency-hosted publication metadata and/or bounded indexed source passage reviewed; not a full-document audit."
+    }
+  ],
+  "records": [
+    {
+      "id": "helvetia-carbonates",
+      "title": "Helvetia camp: azurite and malachite in oxidized ore",
+      "sourceId": "usgs-b582",
+      "url": "https://pubs.usgs.gov/bul/0582/report.pdf#page=106",
+      "year": 1915,
+      "minerals": [
+        "azurite",
+        "malachite",
+        "copper"
+      ],
+      "areaIds": [
+        "helvetia"
+      ],
+      "summary": "Names copper carbonates in the Helvetia camp and relates deposits to limestone replacement and contacts. No crystal quality or current surface availability is established.",
+      "evidenceType": "Historical mineral occurrence",
+      "locator": "Printed p. 98; PDF p. 106",
+      "coordinateAccuracy": "Camp-level description; exact outcrops unlocated",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "helvetia-history",
+      "title": "Helvetia–Rosemont: resolve historical camps and mine names",
+      "sourceId": "azgs-helvetia-history",
+      "url": "https://library.azgs.arizona.edu/item/AGCR-1552427939083-312",
+      "year": 2014,
+      "minerals": [
+        "copper"
+      ],
+      "areaIds": [
+        "helvetia"
+      ],
+      "summary": "Historical synthesis useful for matching archive aliases. The catalogued report is a follow-up source, not modern specimen or collecting-permission evidence.",
+      "evidenceType": "Historical identity / archive record",
+      "locator": "CR-14-D; collection AGCR-1552427939083-312",
+      "coordinateAccuracy": "District context; no collecting target",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "greaterville-placer",
+      "title": "Greaterville placer gravels: bedrock, reworking and overburden",
+      "sourceId": "usgs-b1355",
+      "url": "https://pubs.usgs.gov/bul/1355/report.pdf#page=42",
+      "year": 1972,
+      "minerals": [
+        "gold"
+      ],
+      "areaIds": [
+        "greaterville"
+      ],
+      "summary": "Describes gold-bearing gulch gravels, commonly near bedrock, with repeated historical working and overburden limitations. Historic recovery is not a present detector recommendation.",
+      "evidenceType": "Historical placer compilation",
+      "locator": "Printed pp. 35–37; PDF pp. 42–44",
+      "coordinateAccuracy": "District account; no verified sampling location",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "greaterville-hill",
+      "title": "Greaterville: original 1909 field observations",
+      "sourceId": "usgs-b430a",
+      "url": "https://pubs.usgs.gov/bul/0430a/report.pdf",
+      "year": 1910,
+      "minerals": [
+        "gold"
+      ],
+      "areaIds": [
+        "greaterville"
+      ],
+      "summary": "Hill's original reconnaissance is an upstream source for later placer compilations. Its historic town and wagon-road descriptions must not be reused as current route advice.",
+      "evidenceType": "Original historical reconnaissance",
+      "locator": "Greaterville section begins printed p. 11",
+      "coordinateAccuracy": "Historic descriptive location",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "greaterville-map",
+      "title": "Greaterville placer-gravel map: correlation uncertainty",
+      "sourceId": "usgs-c1103b",
+      "url": "https://pubs.usgs.gov/circ/1994/1103b/report.pdf",
+      "year": 1994,
+      "minerals": [
+        "gold"
+      ],
+      "areaIds": [
+        "greaterville"
+      ],
+      "summary": "Figure 1 adapts Hill's placer locations onto later topography and explicitly notes uncertain placement of some gravels. A mapped gravel patch is a hypothesis needing site confirmation.",
+      "evidenceType": "Historical map interpretation",
+      "locator": "Printed p. 54, Figure 1",
+      "coordinateAccuracy": "Approximate placer depiction; no polygons imported",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "greaterville-geochem",
+      "title": "Greaterville structure and geochemical anomaly maps",
+      "sourceId": "usgs-b1312a",
+      "url": "https://pubs.usgs.gov/publication/b1312A",
+      "year": 1970,
+      "minerals": [
+        "gold",
+        "copper"
+      ],
+      "areaIds": [
+        "greaterville"
+      ],
+      "summary": "Verified publication and plate lead for the next research pass. The detailed map has not been interpreted into Explorer targets.",
+      "evidenceType": "Bibliographic lead",
+      "locator": "Bulletin 1312-A, report and Plate 1",
+      "coordinateAccuracy": "No target geometry extracted",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "harshaw-ores",
+      "title": "Harshaw district: lead–silver veins and copper-bearing mines",
+      "sourceId": "usgs-b582",
+      "url": "https://pubs.usgs.gov/bul/0582/report.pdf#page=260",
+      "year": 1915,
+      "minerals": [
+        "silver",
+        "copper",
+        "gold"
+      ],
+      "areaIds": [
+        "harshaw"
+      ],
+      "summary": "Historical district account describes chiefly lead–silver ores, with gold and copper in some mines. Commodity descriptions do not identify native silver or attractive crystals.",
+      "evidenceType": "Historical ore description",
+      "locator": "Printed pp. 247–248; PDF pp. 260–261",
+      "coordinateAccuracy": "District description; not a site boundary",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "harshaw-flux-closure",
+      "title": "Flux Canyon: specified roads under a dated closure",
+      "sourceId": "flux-order",
+      "url": "https://www.fs.usda.gov/sites/nfs/files/r03/coronado/publication/alerts/Flux%20Canyon%20closure%20order26.pdf",
+      "year": 2026,
+      "minerals": [],
+      "areaIds": [
+        "harshaw"
+      ],
+      "summary": "Order names NFSR 812 and portions of 215, 5785 and 4685 for Oct 1–Nov 30, 2026 unless rescinded. Check the signed order and map; the restriction is not district-wide.",
+      "evidenceType": "Current-at-review road restriction",
+      "locator": "Order 03-05-03-26-012; reviewed 2026-11-18",
+      "coordinateAccuracy": "Road segments; no legal boundary digitized",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "silverbell-geology",
+      "title": "Silver Bell: porphyry copper in a caldera-margin setting",
+      "sourceId": "usgs-of966",
+      "url": "https://pubs.usgs.gov/publication/ofr966",
+      "year": 1996,
+      "minerals": [
+        "copper"
+      ],
+      "areaIds": [
+        "silver-bell"
+      ],
+      "summary": "Geological mapping places porphyry copper intrusions along the caldera margin. This supports a host-rock comparison, not collectible material or free access.",
+      "evidenceType": "Mapped geological context",
+      "locator": "Open-File Report 96-6, abstract and map catalogue",
+      "coordinateAccuracy": "Regional study context",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "silverbell-minerals",
+      "title": "Silverbell: contact deposits, oxidation and occasional wulfenite",
+      "sourceId": "usgs-b529",
+      "url": "https://pubs.usgs.gov/bul/0529/report.pdf",
+      "year": 1913,
+      "minerals": [
+        "copper",
+        "quartz",
+        "wulfenite"
+      ],
+      "areaIds": [
+        "silver-bell"
+      ],
+      "summary": "The district summary distinguishes contact deposits, disseminations and veins, with quartz and occasional wulfenite. Reported ore minerals do not establish display specimens.",
+      "evidenceType": "Historical mineral occurrence",
+      "locator": "Printed p. 197, SILVERBELL, ARIZONA",
+      "coordinateAccuracy": "District context; not a wulfenite waypoint",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "oldhat-copper",
+      "title": "Old Hat: original copper-deposit investigation",
+      "sourceId": "usgs-of4314",
+      "url": "https://pubs.usgs.gov/of/1943/0014/report.pdf",
+      "year": 1943,
+      "minerals": [
+        "copper"
+      ],
+      "areaIds": [
+        "old-hat"
+      ],
+      "summary": "A 1942–43 copper investigation describes a rugged area around Oracle Ridge. The report's old road description cannot establish a straightforward approach today.",
+      "evidenceType": "Original historical field report",
+      "locator": "Introduction, printed p. 1; report and geological plates",
+      "coordinateAccuracy": "T. 11 S., R. 16 E.; district anchor only",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "arivaca-catalogue",
+      "title": "Arivaca Creek placer: indexed historical Au–Ag occurrence",
+      "sourceId": "usgs-of90276",
+      "url": "https://pubs.usgs.gov/of/1990/0276/report.pdf",
+      "year": 1990,
+      "minerals": [
+        "gold",
+        "silver"
+      ],
+      "areaIds": [
+        "arivaca"
+      ],
+      "summary": "Catalogue entry 274 lists Arivaca Creek placer with gold and silver. This limited entry is a lead for original files, not evidence of nuggets, current recovery or viable material.",
+      "evidenceType": "Historical catalogue entry",
+      "locator": "Appendix, printed p. 107, entry 274",
+      "coordinateAccuracy": "Historic point, datum unspecified; generalized for overview",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    },
+    {
+      "id": "arivaca-map",
+      "title": "Arivaca quadrangle: geological-map follow-up",
+      "sourceId": "usgs-mf2320",
+      "url": "https://pubs.usgs.gov/publication/mf2320",
+      "year": 1996,
+      "minerals": [
+        "gold"
+      ],
+      "areaIds": [
+        "arivaca"
+      ],
+      "summary": "Original geological map is available as a bibliographic lead. No mineralized corridor or collecting area has been inferred from its catalogue footprint.",
+      "evidenceType": "Bibliographic lead",
+      "locator": "Miscellaneous Field Studies Map 2320",
+      "coordinateAccuracy": "Quadrangle map lead; no local target extracted",
+      "bookEdition": null,
+      "bookPage": null,
+      "accessed": "2026-11-18"
+    }
+  ],
+  "areas": [
+    {
+      "status": "Historical lead · field access unknown",
+      "driveMinutes": null,
+      "driveNote": "No route has been timed to an authorized access point. Screen against approximately 120 minutes driving one way from Tucson; road distance is not a radius.",
+      "permission": "Unknown — surface owner, mineral estate, claims and collecting authorization have not been checked. Personal-use rules do not authorize collecting for sale.",
+      "permissionStatus": "unknown",
+      "commercialRights": "Unknown — obtain specific commercial sourcing authority before collecting Artisan Stones inventory.",
+      "specimenEvidence": "Unknown — no current crystal size, condition, abundance or lapidary-quality observations.",
+      "detectorSuitability": "Unknown — neither equipment nor target size, depth, ground response and method permission have been established.",
+      "coordinateRole": "Regional research label only; not a collecting waypoint, mine entrance or legal boundary.",
+      "routeStatus": "Unknown",
+      "fieldReady": false,
+      "authorizedAlternatives": [],
+      "findProbability": null,
+      "cautions": [
+        "Stay on authorized safe surface ground; never enter shafts, adits or unstable workings.",
+        "Do not disturb mine waste, create dust, or collect material before the relevant rights and method are confirmed.",
+        "Check weather, closures, turnaround and the borrowed truck's actual condition before departure."
+      ],
+      "id": "helvetia",
+      "name": "Helvetia–Rosemont",
+      "region": "Northern Santa Rita Mountains",
+      "lat": 31.87,
+      "lon": -110.78,
+      "coordinateAccuracy": "Regional catalogue anchor rounded to 0.01°; district-scale uncertainty is unquantified. Not the location of the reported specimens.",
+      "coordinateSource": "USGS Circular 858-C, printed p. 47, Helvetia district: 31°52′ N / 110°47′ W.",
+      "coordinateSourceIds": [
+        "usgs-c858c"
+      ],
+      "minerals": [
+        "azurite",
+        "malachite",
+        "copper"
+      ],
+      "recordIds": [
+        "helvetia-carbonates",
+        "helvetia-history"
+      ],
+      "alternatives": [
+        "greaterville",
+        "harshaw"
+      ],
+      "priority": {
+        "evidence": 4,
+        "access": 0,
+        "specimen": 0
+      },
+      "summary": "Start with an explicit historical copper-mineral observation, then find out whether any matching surface setting can legally and practically be examined.",
+      "geology": "Historical account: oxidized copper minerals in limestone replacement/contact settings.",
+      "evidence": "USGS named azurite and malachite at Helvetia camp in 1915. The broader district label must not spread that observation to every mine or slope.",
+      "searchPlan": "Desk hypothesis: trace the reported camp and limestone-contact setting into an original mine file and later map. Promote only a precisely located, permitted surface patch. No searchable patch has yet been selected.",
+      "searchMethod": "If a site is authorized, use a short visual surface traverse and hand lens to distinguish discrete crystals or coherent material from thin staining. Photograph in place with scale; do not open workings or cut into slopes.",
+      "stopCriteria": "Stop or switch to a separately authorized alternative if the approach requires unconfirmed clearance, a gate/claim is unresolved, or the allotted reconnaissance finds only staining and no repeatable material. Log that negative result.",
+      "observations": "Record search minutes and footprint, host rock/contact confidence, stain versus crystal, crystal size/condition, loose versus in-place material, photo scale, exact permission scope and confidence.",
+      "access": "Unknown. Resolve current parcels and operator/claim boundaries before selecting a route; the old camp name is not permission.",
+      "hostContext": "Contact / replacement hypothesis; original camp and modern surface mapping still need reconciliation.",
+      "geometry": null,
+      "mapReady": false,
+      "mapDisplay": "regional-reference-only",
+      "ownershipStatus": "not_checked",
+      "claimsStatus": "not_checked",
+      "mineralEstateStatus": "not_checked",
+      "collectingStatus": "not_checked",
+      "disturbanceStatus": "not_checked",
+      "commercialStatus": "not_checked",
+      "overnightStatus": "not_checked",
+      "researchStatus": "draft",
+      "searchFootprint": null,
+      "tripSelection": "hold-until-site-clearance",
+      "alternativesNote": "Regional research comparisons only; no alternative collecting site is authorized or route-verified.",
+      "priorityRationale": "Desk evidence 4/5; access 0/5 because no exact authorized site/route; specimen quality 0/5 because no current quality evidence. This is review order, never discovery odds.",
+      "upstreamAreaId": "explorer-helvetia-rosemont",
+      "upstreamEvidenceIds": [
+        "helvetia-minerals-1915"
+      ],
+      "upstreamResearchPriority": "first_screen",
+      "upstreamGeometry": null
+    },
+    {
+      "status": "Historical lead · field access unknown",
+      "driveMinutes": null,
+      "driveNote": "No route has been timed to an authorized access point. Screen against approximately 120 minutes driving one way from Tucson; road distance is not a radius.",
+      "permission": "Unknown — surface owner, mineral estate, claims and collecting authorization have not been checked. Personal-use rules do not authorize collecting for sale.",
+      "permissionStatus": "unknown",
+      "commercialRights": "Unknown — obtain specific commercial sourcing authority before collecting Artisan Stones inventory.",
+      "specimenEvidence": "Unknown — no current crystal size, condition, abundance or lapidary-quality observations.",
+      "detectorSuitability": "Unknown — neither equipment nor target size, depth, ground response and method permission have been established.",
+      "coordinateRole": "Regional research label only; not a collecting waypoint, mine entrance or legal boundary.",
+      "routeStatus": "Unknown",
+      "fieldReady": false,
+      "authorizedAlternatives": [],
+      "findProbability": null,
+      "cautions": [
+        "Stay on authorized safe surface ground; never enter shafts, adits or unstable workings.",
+        "Do not disturb mine waste, create dust, or collect material before the relevant rights and method are confirmed.",
+        "Check weather, closures, turnaround and the borrowed truck's actual condition before departure."
+      ],
+      "id": "greaterville",
+      "name": "Greaterville",
+      "region": "Eastern Santa Rita Mountains",
+      "lat": 31.77,
+      "lon": -110.75,
+      "coordinateAccuracy": "Overview midpoint of Figure 1's regional frame, rounded to 0.01°. Original mapped gravels include uncertain correlations; no gravel polygon is used.",
+      "coordinateSource": "USGS Circular 1103-B, printed p. 54, Figure 1: frame approximately 31°45′–31°47′30″ N and 110°42′30″–110°47′30″ W.",
+      "coordinateSourceIds": [
+        "usgs-c1103b"
+      ],
+      "minerals": [
+        "gold"
+      ],
+      "recordIds": [
+        "greaterville-placer",
+        "greaterville-hill",
+        "greaterville-map",
+        "greaterville-geochem"
+      ],
+      "alternatives": [
+        "helvetia",
+        "harshaw"
+      ],
+      "priority": {
+        "evidence": 4,
+        "access": 0,
+        "specimen": 0
+      },
+      "summary": "A placer-learning research track with substantial historical documentation, reworking and depth constraints that need a small, controlled field test.",
+      "geology": "Historical gold-bearing gulch gravels commonly discussed relative to bedrock and overburden.",
+      "evidence": "The 1972 account compiles earlier work, including Hill; multiple citations do not count as separate modern successes. The 1994 map warns of uncertain placer placement.",
+      "searchPlan": "Desk hypothesis: locate an authorized gravel/bedrock setting and establish reworking history and practical sampling depth. Choose one method after equipment and permission are known; no detector-first claim is justified.",
+      "searchMethod": "If authorized for the selected method, compare small, consistent sample volumes from a defined exposed setting and a control setting; record effort and negative samples. Avoid undercut banks, deep excavation and storm drainage.",
+      "stopCriteria": "Stop if legal method/access is unresolved, water/weather makes drainage unsafe, bedrock is inaccessible, or the plan requires deep disturbance. A repeatable no-find series should lower that precise hypothesis, not imply the whole district is barren.",
+      "observations": "Log volume or traversed area, method/equipment, time, depth/overburden, bedrock exposure, reworking evidence, visible gold size and verified identification. Keep detector response separate from gold recovery.",
+      "access": "Unknown. Exact parcels, claims, drainage access and permitted disturbance need current review.",
+      "hostContext": "Placer gravel / bedrock comparison; no detector-sized remaining gold established.",
+      "geometry": null,
+      "mapReady": false,
+      "mapDisplay": "regional-reference-only",
+      "ownershipStatus": "not_checked",
+      "claimsStatus": "not_checked",
+      "mineralEstateStatus": "not_checked",
+      "collectingStatus": "not_checked",
+      "disturbanceStatus": "not_checked",
+      "commercialStatus": "not_checked",
+      "overnightStatus": "not_checked",
+      "researchStatus": "draft",
+      "searchFootprint": null,
+      "tripSelection": "hold-until-site-clearance",
+      "alternativesNote": "Regional research comparisons only; no alternative collecting site is authorized or route-verified.",
+      "priorityRationale": "Desk evidence 4/5; access 0/5 because no exact authorized site/route; specimen quality 0/5 because no current quality evidence. This is review order, never discovery odds.",
+      "upstreamAreaId": "explorer-greaterville",
+      "upstreamEvidenceIds": [
+        "greaterville-placer-1972"
+      ],
+      "upstreamResearchPriority": "parallel_track",
+      "upstreamGeometry": null
+    },
+    {
+      "status": "Historical lead · hold for trip selection",
+      "driveMinutes": null,
+      "driveNote": "No route has been timed to an authorized access point. Screen against approximately 120 minutes driving one way from Tucson; road distance is not a radius.",
+      "permission": "Unknown — surface owner, mineral estate, claims and collecting authorization have not been checked. Personal-use rules do not authorize collecting for sale.",
+      "permissionStatus": "unknown",
+      "commercialRights": "Unknown — obtain specific commercial sourcing authority before collecting Artisan Stones inventory.",
+      "specimenEvidence": "Unknown — no current crystal size, condition, abundance or lapidary-quality observations.",
+      "detectorSuitability": "Unknown — neither equipment nor target size, depth, ground response and method permission have been established.",
+      "coordinateRole": "Regional research label only; not a collecting waypoint, mine entrance or legal boundary.",
+      "routeStatus": "Dated road restriction; remaining routes unknown",
+      "fieldReady": false,
+      "authorizedAlternatives": [],
+      "findProbability": null,
+      "cautions": [
+        "Stay on authorized safe surface ground; never enter shafts, adits or unstable workings.",
+        "Do not disturb mine waste, create dust, or collect material before the relevant rights and method are confirmed.",
+        "Check weather, closures, turnaround and the borrowed truck's actual condition before departure."
+      ],
+      "id": "harshaw",
+      "name": "Harshaw",
+      "region": "Northern Patagonia Mountains",
+      "lat": 31.47,
+      "lon": -110.73,
+      "coordinateAccuracy": "Approximate district center from a 1962 regional map, rounded to 0.01°; not a vein, road or property boundary.",
+      "coordinateSource": "USGS Mineral Investigations Resource Map 34, Arizona entry 37: 31°28′ N / 110°44′ W.",
+      "coordinateSourceIds": [
+        "usgs-mr34"
+      ],
+      "minerals": [
+        "silver",
+        "copper",
+        "gold"
+      ],
+      "recordIds": [
+        "harshaw-ores",
+        "harshaw-flux-closure"
+      ],
+      "alternatives": [
+        "greaterville",
+        "helvetia"
+      ],
+      "priority": {
+        "evidence": 3,
+        "access": 0,
+        "specimen": 0
+      },
+      "summary": "Compare a broader ore-mineral suite, but require named species and specimen descriptions before choosing material to seek.",
+      "geology": "Historical lead–silver vein and replacement contexts; some copper-bearing mines.",
+      "evidence": "The 1915 district account establishes commodities. It does not establish native silver, azurite crystals, or present specimen quality.",
+      "searchPlan": "Desk hypothesis: select one named mine record with explicit mineral species and surface context. Search for crystal habit, size and dated photographs before considering field access; a district commodity label is too broad.",
+      "searchMethod": "If separately authorized, make a visual reconnaissance of stable surface material only, document host/vein relationships and avoid dusty tailings. Do not infer silver content from color or shine.",
+      "stopCriteria": "Do not use roads covered by the Flux Canyon order while effective. Stop at unresolved permissions, remediation areas, dust-producing waste or a mismatch between the record and actual terrain.",
+      "observations": "Record named species versus tentative identification, matrix and crystal habit, scale photographs, searched area/time, material source and negative observations; retain the exact mine/district identity.",
+      "access": "Specific road restriction documented at review: Flux Canyon and named spurs, Oct 1–Nov 30, 2026 unless rescinded. Other routes and all collecting permissions remain unknown.",
+      "hostContext": "Vein / replacement comparison; commodity evidence is weaker than species-level specimen evidence.",
+      "roadRestriction": {
+        "sourceId": "flux-order",
+        "statusAsOf": "2026-11-18",
+        "effectiveFrom": "2026-10-01",
+        "effectiveThrough": "2026-11-30",
+        "scope": "NFSR 812 and specified portions of 215, 5785 and 4685; see signed order/map",
+        "districtWide": false
+      },
+      "geometry": null,
+      "mapReady": false,
+      "mapDisplay": "regional-reference-only",
+      "ownershipStatus": "not_checked",
+      "claimsStatus": "not_checked",
+      "mineralEstateStatus": "not_checked",
+      "collectingStatus": "not_checked",
+      "disturbanceStatus": "not_checked",
+      "commercialStatus": "not_checked",
+      "overnightStatus": "not_checked",
+      "researchStatus": "draft",
+      "searchFootprint": null,
+      "tripSelection": "hold",
+      "alternativesNote": "Regional research comparisons only; no alternative collecting site is authorized or route-verified.",
+      "priorityRationale": "Lower-priority archive comparison only. Commodity descriptions lack species/quality detail, and the dated Flux Canyon restriction affects possible approaches. Hold from trip selection.",
+      "upstreamAreaId": "explorer-harshaw",
+      "upstreamEvidenceIds": [
+        "harshaw-ores-1915"
+      ],
+      "upstreamResearchPriority": "hold",
+      "upstreamGeometry": null
+    },
+    {
+      "status": "Historical lead · field access unknown",
+      "driveMinutes": null,
+      "driveNote": "No route has been timed to an authorized access point. Screen against approximately 120 minutes driving one way from Tucson; road distance is not a radius.",
+      "permission": "Unknown — surface owner, mineral estate, claims and collecting authorization have not been checked. Personal-use rules do not authorize collecting for sale.",
+      "permissionStatus": "unknown",
+      "commercialRights": "Unknown — obtain specific commercial sourcing authority before collecting Artisan Stones inventory.",
+      "specimenEvidence": "Unknown — no current crystal size, condition, abundance or lapidary-quality observations.",
+      "detectorSuitability": "Unknown — neither equipment nor target size, depth, ground response and method permission have been established.",
+      "coordinateRole": "Regional research label only; not a collecting waypoint, mine entrance or legal boundary.",
+      "routeStatus": "Unknown",
+      "fieldReady": false,
+      "authorizedAlternatives": [],
+      "findProbability": null,
+      "cautions": [
+        "Stay on authorized safe surface ground; never enter shafts, adits or unstable workings.",
+        "Do not disturb mine waste, create dust, or collect material before the relevant rights and method are confirmed.",
+        "Check weather, closures, turnaround and the borrowed truck's actual condition before departure."
+      ],
+      "id": "silver-bell",
+      "name": "Silver Bell",
+      "region": "Silver Bell Mountains · northwest of Tucson",
+      "lat": 32.3,
+      "lon": -111.5,
+      "coordinateAccuracy": "Published regional study coordinate at 0.1° resolution; several-kilometre context only, not an occurrence waypoint.",
+      "coordinateSource": "Hagstrum & Sawyer (1989) abstract: 32.3° N / 248.5° E, converted to −111.5° longitude.",
+      "coordinateSourceIds": [
+        "usgs-silverbell-position"
+      ],
+      "minerals": [
+        "copper",
+        "quartz",
+        "wulfenite"
+      ],
+      "recordIds": [
+        "silverbell-geology",
+        "silverbell-minerals"
+      ],
+      "alternatives": [
+        "old-hat"
+      ],
+      "priority": {
+        "evidence": 3,
+        "access": 0,
+        "specimen": 0
+      },
+      "summary": "Use original geology to distinguish contact, vein and disseminated settings; occasional mineral mentions warrant archive follow-up, not a collecting promise.",
+      "geology": "Mapped porphyry-copper intrusions associated with a caldera margin; historical summary also describes contact deposits.",
+      "evidence": "A 1913 account reports occasional wulfenite without a crystal-quality or surface-availability assessment. The 1996 map supplies regional host context.",
+      "searchPlan": "Desk hypothesis: resolve the exact old mineral report and host setting before screening land. Keep Silver Bell in Pima County separate from similarly named Silver Bill / other districts.",
+      "searchMethod": "No field target yet. After a specific stable surface site and activity are authorized, compare matrix and crystal form visually. A large copper mine or geological anomaly is not itself searchable collecting terrain.",
+      "stopCriteria": "Stop if the lead resolves only to operating/private mine property without express permission, or if the source contains no locatable specimen occurrence. Do not approach pits, leach facilities or industrial waste.",
+      "observations": "Record alias resolution, exact source passage, crystal versus massive material, matrix association, permission scope, time and a photographic no-find control.",
+      "access": "Unknown. Screen current operating boundaries, land and mineral rights before route planning; no mine access assumed.",
+      "hostContext": "Porphyry / contact / vein settings must be distinguished rather than merged into an ore corridor.",
+      "geometry": null,
+      "mapReady": false,
+      "mapDisplay": "regional-reference-only",
+      "ownershipStatus": "not_checked",
+      "claimsStatus": "not_checked",
+      "mineralEstateStatus": "not_checked",
+      "collectingStatus": "not_checked",
+      "disturbanceStatus": "not_checked",
+      "commercialStatus": "not_checked",
+      "overnightStatus": "not_checked",
+      "researchStatus": "draft",
+      "searchFootprint": null,
+      "tripSelection": "hold-until-site-clearance",
+      "alternativesNote": "Regional research comparisons only; no alternative collecting site is authorized or route-verified.",
+      "priorityRationale": "Desk evidence 3/5; access 0/5 because no exact authorized site/route; specimen quality 0/5 because no current quality evidence. This is review order, never discovery odds."
+    },
+    {
+      "status": "Historical lead · field access unknown",
+      "driveMinutes": null,
+      "driveNote": "No route has been timed to an authorized access point. Screen against approximately 120 minutes driving one way from Tucson; road distance is not a radius.",
+      "permission": "Unknown — surface owner, mineral estate, claims and collecting authorization have not been checked. Personal-use rules do not authorize collecting for sale.",
+      "permissionStatus": "unknown",
+      "commercialRights": "Unknown — obtain specific commercial sourcing authority before collecting Artisan Stones inventory.",
+      "specimenEvidence": "Unknown — no current crystal size, condition, abundance or lapidary-quality observations.",
+      "detectorSuitability": "Unknown — neither equipment nor target size, depth, ground response and method permission have been established.",
+      "coordinateRole": "Regional research label only; not a collecting waypoint, mine entrance or legal boundary.",
+      "routeStatus": "Unknown",
+      "fieldReady": false,
+      "authorizedAlternatives": [],
+      "findProbability": null,
+      "cautions": [
+        "Stay on authorized safe surface ground; never enter shafts, adits or unstable workings.",
+        "Do not disturb mine waste, create dust, or collect material before the relevant rights and method are confirmed.",
+        "Check weather, closures, turnaround and the borrowed truck's actual condition before departure."
+      ],
+      "id": "old-hat",
+      "name": "Old Hat / Oracle Ridge",
+      "region": "Santa Catalina Mountains",
+      "lat": 32.47,
+      "lon": -110.73,
+      "coordinateAccuracy": "Regional district-table coordinate rounded to 0.01°; district extent and practical approach remain unverified.",
+      "coordinateSource": "USGS Circular 858-C, printed p. 47, Old Hat district: 32°28′ N / 110°44′ W.",
+      "coordinateSourceIds": [
+        "usgs-c858c"
+      ],
+      "minerals": [
+        "copper"
+      ],
+      "recordIds": [
+        "oldhat-copper"
+      ],
+      "alternatives": [
+        "silver-bell"
+      ],
+      "priority": {
+        "evidence": 2,
+        "access": 0,
+        "specimen": 0
+      },
+      "summary": "A lower-priority copper-geology comparison because rugged terrain and absent specimen evidence may defeat the borrowed-truck weekend brief.",
+      "geology": "Historical copper investigation around Oracle Ridge; the regional catalogue classifies a skarn context.",
+      "evidence": "The original 1943 investigation describes rugged terrain. Its production figures and historic road mileage cannot establish specimens or current road condition.",
+      "searchPlan": "Desk hypothesis: use the report's surface geology and a current map to see whether any authorized, straightforward approach exists. Reject the area early if access depends on technical roads or unspecified truck capability.",
+      "searchMethod": "No field target yet. If a permitted, accessible surface exposure is identified, examine mineralized versus barren host rock with a short fixed-time visual traverse; record their difference.",
+      "stopCriteria": "Stop before committing if clearance/traction requirements are unknown, no easy turnaround is established, or the only useful evidence is from underground workings.",
+      "observations": "Record route surface and measured turnaround/access constraints, host rock, mineral identification confidence, crystal quality, searched footprint and time.",
+      "access": "Unknown. Check current Santa Catalina MVUM, closures and actual road condition. Historic graded-road language is not a vehicle-suitability claim.",
+      "hostContext": "Regional skarn classification; inspect original surface maps before forming a site-level hypothesis.",
+      "geometry": null,
+      "mapReady": false,
+      "mapDisplay": "regional-reference-only",
+      "ownershipStatus": "not_checked",
+      "claimsStatus": "not_checked",
+      "mineralEstateStatus": "not_checked",
+      "collectingStatus": "not_checked",
+      "disturbanceStatus": "not_checked",
+      "commercialStatus": "not_checked",
+      "overnightStatus": "not_checked",
+      "researchStatus": "draft",
+      "searchFootprint": null,
+      "tripSelection": "hold-until-site-clearance",
+      "alternativesNote": "Regional research comparisons only; no alternative collecting site is authorized or route-verified.",
+      "priorityRationale": "Desk evidence 2/5; access 0/5 because no exact authorized site/route; specimen quality 0/5 because no current quality evidence. This is review order, never discovery odds."
+    },
+    {
+      "status": "Historical lead · field access unknown",
+      "driveMinutes": null,
+      "driveNote": "No route has been timed to an authorized access point. Screen against approximately 120 minutes driving one way from Tucson; road distance is not a radius.",
+      "permission": "Unknown — surface owner, mineral estate, claims and collecting authorization have not been checked. Personal-use rules do not authorize collecting for sale.",
+      "permissionStatus": "unknown",
+      "commercialRights": "Unknown — obtain specific commercial sourcing authority before collecting Artisan Stones inventory.",
+      "specimenEvidence": "Unknown — no current crystal size, condition, abundance or lapidary-quality observations.",
+      "detectorSuitability": "Unknown — neither equipment nor target size, depth, ground response and method permission have been established.",
+      "coordinateRole": "Regional research label only; not a collecting waypoint, mine entrance or legal boundary.",
+      "routeStatus": "Unknown",
+      "fieldReady": false,
+      "authorizedAlternatives": [],
+      "findProbability": null,
+      "cautions": [
+        "Stay on authorized safe surface ground; never enter shafts, adits or unstable workings.",
+        "Do not disturb mine waste, create dust, or collect material before the relevant rights and method are confirmed.",
+        "Check weather, closures, turnaround and the borrowed truck's actual condition before departure."
+      ],
+      "id": "arivaca",
+      "name": "Arivaca Creek research lead",
+      "region": "Arivaca region · southwest of Tucson",
+      "lat": 31.59,
+      "lon": -111.36,
+      "coordinateAccuracy": "Historical catalogue point generalized to 0.01° for a regional label. Datum and original positional accuracy unspecified; do not navigate to it.",
+      "coordinateSource": "USGS OFR 90-276, appendix p. 107, entry 274: 31°35′29″ N / 111°21′30″ W.",
+      "coordinateSourceIds": [
+        "usgs-of90276"
+      ],
+      "minerals": [
+        "gold",
+        "silver"
+      ],
+      "recordIds": [
+        "arivaca-catalogue",
+        "arivaca-map"
+      ],
+      "alternatives": [],
+      "priority": {
+        "evidence": 1,
+        "access": 0,
+        "specimen": 0
+      },
+      "summary": "A deliberately low-confidence archive lead: an indexed placer occurrence is the starting question, with almost every field-critical detail unresolved.",
+      "geology": "A historical placer catalogue entry, with the Arivaca geological map available for follow-up.",
+      "evidence": "The 1990 index lists Au–Ag at Arivaca Creek placer. It does not describe recoverable sizes, grade, current material or attractive specimens.",
+      "searchPlan": "Retrieve the original file behind catalogue entry 274 and resolve the watercourse and land status. Check whether this is a distinct observation or a repeated compilation before adding evidential weight.",
+      "searchMethod": "No field search justified yet. If original evidence and permissions support it, design a small consistent placer test appropriate to actual equipment and water conditions.",
+      "stopCriteria": "Keep as desk research if no original occurrence description, permitted method, access point or practical test can be established. Do not infer permission along a creek from public-road access.",
+      "observations": "First capture original-file lineage and geographic uncertainty; later log sample volume, method, depth, effort, identification and no-find outcomes.",
+      "access": "Unknown. Resolve ownership, protected land, claims and watercourse restrictions for an exact parcel; no creek access assumed.",
+      "hostContext": "Placer type indexed; host/gravel geometry still unverified.",
+      "geometry": null,
+      "mapReady": false,
+      "mapDisplay": "regional-reference-only",
+      "ownershipStatus": "not_checked",
+      "claimsStatus": "not_checked",
+      "mineralEstateStatus": "not_checked",
+      "collectingStatus": "not_checked",
+      "disturbanceStatus": "not_checked",
+      "commercialStatus": "not_checked",
+      "overnightStatus": "not_checked",
+      "researchStatus": "draft",
+      "searchFootprint": null,
+      "tripSelection": "hold-until-site-clearance",
+      "alternativesNote": "Regional research comparisons only; no alternative collecting site is authorized or route-verified.",
+      "priorityRationale": "Desk evidence 1/5; access 0/5 because no exact authorized site/route; specimen quality 0/5 because no current quality evidence. This is review order, never discovery odds."
+    }
+  ],
+  "minerals": [
+    {
+      "id": "azurite",
+      "name": "Azurite",
+      "formula": "Cu₃(CO₃)₂(OH)₂",
+      "color": "#287bdf",
+      "description": "A blue copper carbonate; a target for visual specimen research.",
+      "identification": "Deep azure-blue color and glassy to dull appearance are useful clues. Record crystal form and matrix; blue color alone is insufficient.",
+      "cautions": "Thin blue staining is not the same as a durable display specimen. Avoid damaging possible crystals or making dust.",
+      "sourceIds": [
+        "azgs-b120",
+        "azgs-resources"
+      ]
+    },
+    {
+      "id": "malachite",
+      "name": "Malachite",
+      "formula": "Cu₂CO₃(OH)₂",
+      "color": "#46b98c",
+      "description": "A green copper carbonate, often associated with other oxidized copper minerals.",
+      "identification": "Bright green color and radiating or fibrous appearance can support a tentative ID. Photograph texture and associations, then confirm.",
+      "cautions": "Surface staining does not establish cutting quality or a coherent specimen. Identification remains tentative without diagnostic evidence.",
+      "sourceIds": [
+        "azgs-b120",
+        "azgs-resources"
+      ]
+    },
+    {
+      "id": "copper",
+      "name": "Copper minerals",
+      "formula": "Cu-bearing minerals; composition varies",
+      "color": "#ce9266",
+      "description": "A research group covering copper-bearing minerals, not a claim that native copper is present.",
+      "identification": "Record the actual mineral species, host and texture. Copper assays or production records cannot identify a specimen by themselves.",
+      "cautions": "Industrial ore grade and tonnage do not predict collectible crystal quality.",
+      "sourceIds": [
+        "azgs-resources"
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "formula": "Au",
+      "color": "#e3c269",
+      "description": "Native gold research uses a separate placer workflow and explicit effort records.",
+      "identification": "Gold dents rather than crumbling like common lookalikes; USGS distinguishes its yellow streak from dark pyrite/chalcopyrite and pale mica streaks.",
+      "cautions": "Tests can damage a specimen. Historic gold or nuggets do not establish detector-sized targets remaining; equipment and method permissions are unknown.",
+      "sourceIds": [
+        "usgs-gold-id"
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver-bearing material",
+      "formula": "Ag; host minerals vary",
+      "color": "#bccbd3",
+      "description": "Silver may be native, alloyed, in its own minerals, or present in other ores.",
+      "identification": "A silver commodity label or shiny surface is not a native-silver identification. Record host species and seek confirmation.",
+      "cautions": "No native silver specimen occurrence is established for the starter areas. Silver ore can include other metals.",
+      "sourceIds": [
+        "usgs-silver"
+      ]
+    },
+    {
+      "id": "quartz",
+      "name": "Quartz",
+      "formula": "SiO₂",
+      "color": "#b6dce0",
+      "description": "A common host or associated mineral; specimen value depends on form and condition, not simply occurrence.",
+      "identification": "Record visible crystal form, transparency, matrix and damage. Use a mineral reference to confirm rather than treating color as diagnostic.",
+      "cautions": "Quartz veins do not by themselves prove gold, silver, or valuable specimens.",
+      "sourceIds": [
+        "usgs-gemstones"
+      ]
+    },
+    {
+      "id": "wulfenite",
+      "name": "Wulfenite",
+      "formula": "PbMoO₄",
+      "color": "#d7a05c",
+      "description": "A lead molybdate retained as a historical mineral lead at Silver Bell.",
+      "identification": "The starter source names the mineral but does not establish its local crystal habit or quality. Obtain explicit specimen evidence before targeting it.",
+      "cautions": "Handle lead-bearing material carefully and avoid dust. No current collectible crystals are confirmed.",
+      "sourceIds": [
+        "usgs-b529"
+      ]
+    },
+    {
+      "id": "chrysocolla",
+      "name": "Chrysocolla",
+      "formula": "Hydrous copper silicate; composition variable",
+      "color": "#42b9c5",
+      "description": "Blue-green copper-bearing material useful as a comparison when confirming a specimen.",
+      "identification": "Blue-green to sky-blue color with dull, waxy or glassy appearance. Appearance is suggestive, not definitive identification.",
+      "cautions": "Not established as an occurrence in the six starter leads by this dataset. Cutting quality and durability require separate assessment.",
+      "sourceIds": [
+        "azgs-b120"
+      ]
+    }
+  ],
+  "rankingPolicy": {
+    "name": "Desk-research priority",
+    "isModel": false,
+    "discoveryProbability": false,
+    "dimensions": {
+      "evidence": "0 none; 1 catalogue lead; 2 broad original report; 3 geological/mineral context; 4 explicit target-setting account; 5 reserved for independent modern corroboration.",
+      "access": "0 unknown or unresolved. No starter area has a verified authorized route or collecting site.",
+      "specimen": "0 for every starter lead: no explicit current specimen-quality evidence. Named mineral occurrence is scored under evidence, not quality."
+    }
+  },
+  "upstreamImport": {
+    "path": "G:/AI/Documents/Codex/2026-11-18/explorer/outputs/explorer-starter-index.json",
+    "snapshotDate": "2026-11-18",
+    "scope": "Three original area narratives, primary citations and Flux Canyon restriction deliberately transformed into app schema. Added comparison sources and regional-only map anchors are separate app research, not geometry from the upstream index.",
+    "status": "draft",
+    "validation": "Validated research draft: upstream handoff reports 8 gates met, 0 unmet, 0 abandoned; draft, null target geometries and not-ready conditions retained. App source checks are separate.",
+    "snapshotSha256": "9ed2a044217fd056671cb547425f86c879b2d7151e9f46a739d72155fbcbf440"
+  },
+  "limitations": [
+    "No parcel-level permission, claim, surface/mineral ownership or commercial rights review.",
+    "No routed drive time or physical truck-access verification.",
+    "No field-ready search polygons, offline road/topographic maps or current claim layers.",
+    "No present specimen quality, detector fit, discovery odds or business returns established.",
+    "Arizona Mine Data portal identified; individual unpublished mine files have not been retrieved.",
+    "Historical reports and catalogues are not independent modern successes."
+  ],
+  "status": "draft"
+}

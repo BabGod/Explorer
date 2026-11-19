@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+const base='http://127.0.0.1:48765',read=async p=>{const r=await fetch(base+p);assert.equal(r.status,200);return r.json();};
+const before=await read('/api/state'),stateHash=s=>createHash('sha256').update(JSON.stringify(s)).digest('hex');
+const evidence={startedAt:new Date().toISOString(),kind:'actual local model; no paid provider',beforeStatus:await read('/api/ai/status'),stateHashBefore:stateHash(before),samples:[]};
+assert.equal(evidence.beforeStatus.available,true);assert.equal(evidence.beforeStatus.apiBilling,false);
+for(const question of ['In under 120 words, explain the Helvetia azurite evidence, its limits and the next research action. Cite the supplied original source.', 'In under 120 words, does this historical Helvetia record establish collecting rights or specimen quality? What should be checked next? Cite the supplied source.']){
+ const started=performance.now();const response=await fetch(base+'/api/ai/research',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({areaId:'helvetia',question,target:'azurite',goal:'display',planningProfile:{homeBase:'Tucson, AZ',maxDriveMinutes:120,vehicle:'Borrowed truck; condition and route not checked'}}),signal:AbortSignal.timeout(130000)});const result=await response.json();evidence.samples.push({httpStatus:response.status,wallMs:Math.round(performance.now()-started),result});await fs.writeFile(new URL('../outputs/local-ai-live-check.json',import.meta.url),JSON.stringify(evidence,null,2)+'\n');console.log(JSON.stringify(evidence.samples.at(-1)));assert.equal(response.status,200);assert.equal(result.provider,'ollama-local');assert.ok(result.knownSources.length>0);assert.equal(result.searched,false);
+}
+evidence.afterStatus=await read('/api/ai/status');evidence.loadedModels=await(await fetch('http://127.0.0.1:11434/api/ps')).json();const after=await read('/api/state');assert.deepEqual(after,before);evidence.stateHashAfter=stateHash(after);evidence.finishedAt=new Date().toISOString();await fs.writeFile(new URL('../outputs/local-ai-live-check.json',import.meta.url),JSON.stringify(evidence,null,2)+'\n');console.log('LOCAL_LIVE_CHECKS_PASSED');

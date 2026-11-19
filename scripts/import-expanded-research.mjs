@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import {convertResearchExpansion} from '../lib/research-expansion.mjs';
+const gate=new URL('../../work/minerals/GATES.md',import.meta.url);
+if(/- \[ \] M/.test(fs.readFileSync(gate,'utf8')))throw Error('Upstream mineral research gates remain pending; no app import written.');
+const indexURL=new URL('../../outputs/explorer-expanded-index.json',import.meta.url),expURL=new URL('../../outputs/explorer-mineral-expansion.json',import.meta.url);
+const indexBytes=fs.readFileSync(indexURL),expBytes=fs.readFileSync(expURL),base=JSON.parse(fs.readFileSync(new URL('../public/data/research.json',import.meta.url)));
+const result=convertResearchExpansion(JSON.parse(indexBytes),JSON.parse(expBytes),base);
+result.import={importedAt:new Date().toISOString(),artifacts:[{name:'explorer-expanded-index.json',sha256:crypto.createHash('sha256').update(indexBytes).digest('hex')},{name:'explorer-mineral-expansion.json',sha256:crypto.createHash('sha256').update(expBytes).digest('hex')}]};
+fs.writeFileSync(new URL('../public/data/research-expansion.json',import.meta.url),JSON.stringify(result,null,2)+'\n');
+console.log('EXPANDED_RESEARCH_IMPORTED',result.areas.length+' new areas',result.records.length+' records',result.sources.length+' sources',result.inventory.length+' inventory rows');
