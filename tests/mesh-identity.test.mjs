@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import {meshDeviceIds,createMeshChecker} from '../lib/remote-access.mjs';
+let checks=0;
+const equal=(actual,expected)=>{assert.deepEqual(actual,expected);checks++;};
+const key=c=>c.repeat(43)+'=';
+const config={version:1,enabled:true,host:'explorer.netbird.cloud',bindAddress:'100.100.1.2',port:48767,interfaceName:'fixture-mesh',netbirdExecutable:'G:/fixture/netbird.exe',pcPublicKey:key('A'),devices:[{id:'owner',label:'Owner',role:'owner',ip:'100.100.1.3',publicKey:key('B')},{id:'member',label:'Member',role:'member',ip:'100.100.1.4',publicKey:key('C')}]};
+const status={management:{connected:true},netbirdIp:config.bindAddress+'/16',fqdn:config.host+'.',publicKey:config.pcPublicKey,peers:{details:config.devices.map(d=>({netbirdIp:d.ip,publicKey:d.publicKey}))}};
+equal(meshDeviceIds(config,status),['owner','member']);
+const removed=structuredClone(status);removed.peers.details.pop();
+assert.throws(()=>meshDeviceIds(config,removed),/absent/);checks++;
+equal(meshDeviceIds(config,removed,{requireAllDevices:false}),['owner']);
+const replaced=structuredClone(status);replaced.peers.details[1].publicKey=key('D');
+equal(meshDeviceIds(config,replaced,{requireAllDevices:false}),['owner']);
+for(const patch of [{management:{connected:false}},{publicKey:key('Z')},{netbirdIp:'100.100.1.9'},{fqdn:'other.netbird.cloud'}]){assert.throws(()=>meshDeviceIds(config,{...status,...patch},{requireAllDevices:false}),/match/);checks++;}
+let time=0,reads=0,visible=['owner','member'],fail=false,releaseRead;
+const checker=createMeshChecker(config,{now:()=>time,readStatus:async()=>{reads++;if(fail)throw Error('Fixture management offline');return [...visible];}});
+await Promise.all(config.devices.map(checker));equal(reads,1);
+visible=['owner'];time=15001;
+await checker(config.devices[0]);equal(reads,2);
+await assert.rejects(checker(config.devices[1]),/no longer/);checks++;
+await checker(config.devices[0]);equal(reads,2);
+fail=true;time=30002;await assert.rejects(checker(config.devices[0]),/offline/);checks++;
+await assert.rejects(checker(config.devices[0]),/offline/);checks++;equal(reads,4);
+fail=false;await checker(config.devices[0]);equal(reads,5);
+visible=['owner','member'];time=45003;await checker(config.devices[1]);equal(reads,6);
+console.log('MESH_IDENTITY_CHECKS_PASSED '+checks+' controls: one removed phone cannot disable another; peer keys and PC identity fail closed; cache expiry/concurrency/offline recovery. No live mesh operations.');

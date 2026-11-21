@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {defaultState} from '../lib/validation.mjs';
-const nodes=new Map(),listeners=new Map();let inMemoryState=defaultState(),ready;
+const nodes=new Map(),listeners=new Map();let inMemoryState=defaultState(),ready,failSaveStatus=0,holdSave=false,saveStarted,releaseSave;
 inMemoryState.settings.maxDriveMinutes=90;inMemoryState.settings.vehicle='Paved roads only; no high-clearance assumption';
 const firstPage=new Promise(r=>ready=r);let timeout,checks=0,statusRequests=0,failStatus=false,modelFailure=null;
 const check=(value,message)=>{assert.ok(value,message);checks++;};
@@ -19,7 +19,7 @@ globalThis.location={hash:'#guide'};globalThis.window={scrollTo(){}};globalThis.
 globalThis.FormData=class {constructor(form){this.values=new Map(Object.entries(form.values||{}));}get(key){return this.values.get(key)??null;}has(key){return this.values.has(key);}[Symbol.iterator](){return this.values[Symbol.iterator]();}};
 globalThis.fetch=async(url,options={})=>{
  if(url==='/api/state'){
-  if(options.method==='PUT'){const incoming=JSON.parse(options.body);assert.equal(options.headers['If-Match'],String(inMemoryState.revision));inMemoryState={...incoming,revision:inMemoryState.revision+1};}
+  if(options.method==='PUT'){if(holdSave)await new Promise(resolve=>{releaseSave=resolve;saveStarted();});if(failSaveStatus)return Response.json({error:'Fixture settings save rejected'},{status:failSaveStatus});const incoming=JSON.parse(options.body);assert.equal(options.headers['If-Match'],String(inMemoryState.revision));inMemoryState={...incoming,revision:inMemoryState.revision+1};}
   return Response.json(inMemoryState);
  }
  if(url==='/api/health')return Response.json({ok:true,dataPath:'G:/AI/ISOLATED MEMORY/data',exportPath:'G:/AI/ISOLATED MEMORY/exports'});
@@ -37,7 +37,7 @@ globalThis.fetch=async(url,options={})=>{
  throw Error('Unexpected fixture request; external/runtime requests are forbidden: '+url);
 };
 const click=async(action,id='')=>{const el={dataset:{action,id},closest:()=>null,disabled:false};for(const fn of listeners.get('click')||[])await fn({target:{closest:selector=>selector==='[data-action]'?el:null},preventDefault(){}});};
-const change=async(id,value)=>{for(const fn of listeners.get('change')||[])await fn({target:{id,value}});};
+const change=async(id,value,extras={})=>{const target={id,value,...extras};for(const fn of listeners.get('change')||[])await fn({target});return target;};
 const input=async(id,value)=>{for(const fn of listeners.get('input')||[])await fn({target:{id,value}});};
 const submitAI=async(values={})=>{
  const button={disabled:false,textContent:''},error={className:'form-error',textContent:''};
@@ -54,6 +54,32 @@ try{
  check(node('#app').innerHTML.includes('Amethyst'),'expanded target available on first load');
  check(node('#app').innerHTML.includes('How Explorer works'),'explanation is in main navigation');
  check(!page().includes('McConnico historical amethyst lead'),'longer reference excluded from local dossiers');
+ const questBefore=structuredClone(inMemoryState);
+ await click('nav','quests');check(page().includes('The quest board'));check(page().includes('District markers are not excavation sites'));
+ await click('trip-area','helvetia');
+ for(const name of ['siteDescription','plannedActivity','activityPermission','stopConditions'])check(node('#dialog').innerHTML.includes('name="'+name+'"'),'quest plan exposes '+name);
+ await click('close');await click('nav','quests');await input('guide-search','impossible fixture locality');check(page().includes('No supporting quest'));
+ await click('nav','quests');check(page().includes('data-quest-id="helvetia"'));equal(inMemoryState,questBefore);
+ await click('nav','guide');
+ const settingsBefore=structuredClone(inMemoryState.settings),revisionBefore=inMemoryState.revision;
+ for(const status of [409,503]){
+  failSaveStatus=status;
+  await change('target-select','fluorite');await change('goal-select','lapidary');await click('nav','guide');
+  equal(node('#target-select').value,'all');equal(node('#goal-select').value,'display');
+  equal(inMemoryState.settings,settingsBefore);equal(inMemoryState.revision,revisionBefore);
+  const costs=await change('costs-complete',undefined,{checked:true});equal(costs.checked,false);equal(inMemoryState.settings.costsComplete===true,false);
+  await click('target','gold');await click('nav','guide');equal(node('#target-select').value,'all');
+ }
+ failSaveStatus=0;holdSave=true;const savingStarted=new Promise(resolve=>saveStarted=resolve);
+ const pendingSettings=change('target-select','fluorite');await savingStarted;
+ await change('goal-select','lapidary');equal(inMemoryState.settings,settingsBefore);
+ const busyCosts=await change('costs-complete',undefined,{checked:true});equal(busyCosts.checked,false);
+ releaseSave();await pendingSettings;holdSave=false;await click('nav','guide');
+ equal(node('#target-select').value,'fluorite');equal(node('#goal-select').value,'display');
+ equal(inMemoryState.settings.target,'fluorite');equal(inMemoryState.settings.materialGoal||'display','display');
+ await change('target-select','all');
+ await change('costs-complete',undefined,{checked:true});equal(inMemoryState.settings.costsComplete,true);
+ await change('costs-complete',undefined,{checked:false});equal(inMemoryState.settings.costsComplete,false);
  await change('target-select','amethyst');equal(inMemoryState.settings.target,'amethyst');check(page().includes('No supporting locality'));
  await click('guide-tab','future');check(page().includes('Four Peaks'));check(page().includes('McConnico'));
  await change('target-select','fluorite');await click('guide-tab','inventory');check(page().includes('Indian Creek'));check(page().includes('page=19'));

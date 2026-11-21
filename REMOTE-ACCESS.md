@@ -4,7 +4,7 @@ Explorer runs the dashboard, records and Qwen on your Windows PC. Chrome is the 
 
 ## Current delivery status
 
-The responsive layout, mobile navigation, install metadata, local launcher and optional private HTTPS gateway are implemented. Local fixture verification is separate from real browser/device acceptance. Chrome's agent connection currently reports `Browser is not available: chrome`; the original 12 visible browser/device checks remain open. Neither phone is enrolled or tested over cellular. Do not call this a finished remote deployment.
+The responsive layout, mobile navigation, install metadata, local launcher and optional private HTTPS gateway are implemented. Local fixture verification is separate from real browser/device acceptance. Chrome's agent connection currently reports `Browser is not available: chrome`; the user-approved in-app preview also fails its saved-permission check. The original 12 visible browser/device checks remain open. NetBird 0.83.1 is installed as a running Windows service and reports Connected with an assigned mesh address, but zero other peers. Neither phone is enrolled or tested over cellular. Do not call this a finished remote deployment.
 
 ## Desktop
 
@@ -27,7 +27,7 @@ The PC must be powered on, awake, online, with Explorer and the private gateway 
 ## Activation checklist — still pending
 
 1. Create a NetBird Free account yourself and enroll this PC and both phones. Keep payment details and paid features out of setup. Sign-in and phone permission/certificate screens must be completed by their owner. Use separate accounts for the two people.
-2. The signed Windows 0.83.1 client is staged on this PC at `G:/AI/Tools/NetBird/0.83.1`, verified with the release checksum and a valid NetBird GmbH Windows signature. It is not installed as a service. Windows denied the unelevated service install. An administrator must install/start the client through its supported mechanism. Keep its config, logs and state on `G:/AI/Data/ExplorerRemote/NetBird`, using `NB_STATE_DIR` and explicit CLI paths. Do not create a second client/service if one already exists.
+2. Use the signed official Windows installer. The verified 0.83.1 MSI is under `G:/AI/Cache/Explorer/NetBird-0.83.1`; it installed protected executables under `C:/Program Files/NetBird` and a running automatic service. Do not register a privileged service from the earlier user-writable portable staging folder. Complete Connect/sign-in through NetBird. Its installer currently uses `C:/ProgramData/NetBird`; relocation of configuration/log/state to `G:/AI/Data/ExplorerRemote/NetBird` remains pending a supported service reconfiguration and recovery check. Do not create a second client/service or move active identity files while it is writing.
 3. In NetBird, create dedicated groups for this PC and exactly the two enrolled phones. Add a one-way TCP 48767 phones-to-PC policy, then remove the default ALL-to-ALL policy. Keep client/server routes and SSH disabled; do not disable NetBird's firewall. Match the Windows firewall inbound rule to this exact mesh interface, local mesh IP, the two phone mesh IPs and TCP 48767. No general LAN/internet listener.
 4. Record the actual PC FQDN, mesh interface/IP and public key, plus each phone IP/public key from the authorized peer map. Do not invent these values. Run `node scripts/setup-remote.mjs --help` and supply those values. Setup verifies the actual interface and bounded NetBird status before writing configuration. It prompts locally for a private CA signing password; never put it in chat, arguments or environment variables.
 5. Setup creates an encrypted CA signing key and separate server leaf key, plus `remote/PHONE-SETUP.txt` and a public `root-cert.cer`. Transfer **only the public root certificate** directly to each phone, verify its SHA-256 fingerprint against the local PC and install/trust that certificate through the phone's normal settings. Never copy CA/server private keys. Never bypass HTTPS warnings. Exact steps depend on Android/iPhone.
@@ -41,9 +41,13 @@ Both people can see and edit the same records, photos, expenses and research. Th
 
 The gateway verifies peer identity, exact Host/Origin, a Secure HttpOnly SameSite cookie and a CSRF token on writes. Pairing is rate limited and stored as hashes. Remote shutdown is forbidden. Responses containing private data are not cached. Revision checks prevent silently overwriting a newer save, but there is no live collaborative merge or automatic retry.
 
+Provisioning checks both enrolled phones. At runtime the gateway checks the requesting phone and PC identities; removing one phone no longer disables the other. A missing management connection or mismatched identity fails closed. An expired API session leaves the current form mounted and offers a reconnect dialog. After entering a fresh one-use token, deliberately save again; failed writes are never silently replayed. A delayed failure from an older session cannot expire a newly paired session.
+
 Sessions expire after 12 hours idle or seven days total; logout and expiry require a fresh local pairing token. Revoke a phone immediately with `node scripts/pair-remote.mjs revoke braeden-phone` (or `roommate-phone`, or `all`), then remove a lost device from NetBird. The current pairing scheme deliberately needs PC access to renew a session; it is not unattended permanent access.
 
 The server certificate lasts 90 days. Renew before expiry with `node scripts/setup-remote.mjs --renew`, using the same CA password, then cleanly restart only the private gateway. Existing phone root trust remains valid. Preserve encrypted CA backups privately; remove this specific phone root certificate when retiring access.
+
+Availability acceptance still needs verified startup/recovery after a PC restart, certificate-expiry visibility and the account's periodic NetBird reauthentication policy. No automatic gateway startup or certificate renewal is currently installed. Account settings and device login expiration must be checked before claiming unattended access; do not weaken every device's authentication to solve a PC-only availability issue.
 
 ## Mobile and offline behavior
 
